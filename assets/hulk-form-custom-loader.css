@@ -1,0 +1,20 @@
+.swal-overlay {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: #FFFFFF;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  background-image: url("https://cdn.shopify.com/s/files/1/0621/8783/1343/files/BombBoy-Loading-250px.gif");
+  opacity: 1;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.swal-overlay.swal-overlay--show-modal .swal-modal {
+  display: none;
+}

@@ -1,0 +1,98 @@
+<footer class="footer-home">
+  <div class="container">
+      <div class="footer-content">
+          <div class="footer-left">
+            {% if section.settings.mission-heading != blank %}
+              <h4>{{ section.settings.mission-heading }}</h4>
+            {% endif %}
+
+            {% if section.settings.mission-description != blank %}
+              {{ section.settings.mission-description }}
+            {% endif %}
+          </div>
+          <div class="footer-right">
+               {% if section.settings.follow-heading != blank %}
+                <h4>{{ section.settings.follow-heading }}</h4>
+              {% endif %}
+              <div class="footer-social-nav">
+                  <ul>
+                    {% for block in section.blocks %} 
+                      <li>
+                        <a href="{{ block.settings.social-url }}">
+                            <img src="{{ block.settings.social-media-icon | img_url: '1920x1920' }}" alt="{{ block.settings.icon-alt }}">
+                        </a>
+                      </li>
+                    {% endfor %}
+                  </ul>
+              </div>
+              <div class="currecy-wrap">
+                  <div class="currency-select">
+                      <select name="currency" id="currency">
+                          <option value="USD">United States (USD$)</option>
+                          <option value="CAD">CAD</option>
+                          <option value="EUR">EUR</option>
+                      </select>
+                  </div>
+
+              </div>
+          </div>
+      </div>
+      <div class="copright">
+          <div class="line"></div>
+          <p>Copyright &copy; 2025 RSNL. Powered by Shopify</p>
+      </div>
+  </div>
+</footer>
+
+
+
+{% schema %}
+  {
+    "name": "Home Footer",
+    "settings": [
+      {
+        "type": "text",
+        "id": "mission-heading",
+        "label": "Mission Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "mission-description",
+        "label": "Mission Description"
+      },
+      {
+        "type": "text",
+        "id": "follow-heading",
+        "label": "Mission Heading"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Social List",
+        "type": "social-list",
+        "settings": [
+          {
+            "type": "url",
+            "id": "social-url",
+            "label": "Social Nav URL:"
+          },
+          {
+            "type": "image_picker",
+            "id": "social-media-icon",
+            "label": "Icon:"
+          },
+          {
+            "type": "text",
+            "id": "icon-alt",
+            "label": "Alt:"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Home Footer",
+      }
+    ]
+  }
+{% endschema %}

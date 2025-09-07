@@ -1,0 +1,40 @@
+{% schema %}
+{
+  "name": "Fight Section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "fight_image",
+      "label": "Fight Fallback Image (JPG/PNG)"
+    },
+    {
+      "type": "url",
+      "id": "fight_gif_url",
+      "label": "Fight GIF URL",
+      "info": "Upload your GIF in Settings > Files, then paste the link here."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fight Section"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="fight-sec fight">
+  {% if section.settings.fight_gif_url != blank %}
+    <img 
+      src="{{ section.settings.fight_gif_url }}" 
+      alt="Fight GIF" 
+      style="width:100%; height:auto;"
+      loading="lazy">
+  {% elsif section.settings.fight_image != blank %}
+    <img 
+      src="{{ section.settings.fight_image | image_url: width: 800 }}" 
+      alt="Fight Image" 
+      width="{{ section.settings.fight_image.width }}" 
+      height="{{ section.settings.fight_image.height }}"
+      loading="lazy">
+  {% endif %}
+</section>

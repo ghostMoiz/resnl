@@ -1,0 +1,70 @@
+{% schema %}
+{
+  "name": "Coming to Kickstarter",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "carton_image",
+      "label": "Carton Image"
+    },
+    {
+      "type": "text",
+      "id": "heading_1",
+      "label": "Heading 1",
+      "default": "COMING TO KICKSTARTER"
+    },
+    {
+      "type": "text",
+      "id": "subheading_1",
+      "label": "Subheading 1",
+      "default": "AVAILABLE ONLY THROUGH OUR LAUNCH CAMPAIGN."
+    },
+    {
+      "type": "text",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "BACK EARLY TO UNLOCK!"
+    },
+    {
+      "type": "text",
+      "id": "subheading_2",
+      "label": "Subheading 2",
+      "default": "LIMITED-EDITION DROPS - SURPRISE UPGRADES - EXCLUSIVE RSNL GEAR"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Coming to Kickstarter"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="coming-sec">
+  <div class="custom-container">
+    <div class="coming-content">
+      <div class="coming-carton">
+        {% if section.settings.carton_image %}
+          <img 
+            src="{{ section.settings.carton_image | image_url: width: 800 }}" 
+            alt="Carton" 
+            width="800" 
+            height="auto"
+            loading="lazy">
+        {% endif %}
+      </div>
+      <div class="text-wraper">
+        <h2>{{ section.settings.heading_1 }}</h2>
+      </div>
+      <div class="cnter-desc">
+        <h3>{{ section.settings.subheading_1 }}</h3>
+      </div>
+      <div class="text-wraper top-arows">
+        <h2>{{ section.settings.heading_2 }}</h2>
+      </div>
+      <div class="cnter-desc small">
+        <h3>{{ section.settings.subheading_2 }}</h3>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,171 @@
+{% schema %}
+{
+  "name": "RSNL Landing Page",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo Image"
+    },
+    {
+      "type": "text",
+      "id": "kickstarter_text",
+      "label": "Kickstarter Heading",
+      "default": "COMING TO KICKSTARTER :"
+    },
+    {
+      "type": "text",
+      "id": "countdown_date",
+      "label": "Countdown Date (YYYY-MM-DD HH:MM)",
+      "default": "2025-09-15 18:00"
+    },
+    {
+      "type": "text",
+      "id": "banner_subtitle",
+      "label": "Banner Subtitle",
+      "default": "THE RSNL GX"
+    },
+    {
+      "type": "text",
+      "id": "banner_title",
+      "label": "Banner Title",
+      "default": "WEAPONIZED PERSONAL CARE."
+    },
+    {
+      "type": "textarea",
+      "id": "banner_desc",
+      "label": "Banner Description",
+      "default": "A FRAGRANCE THAT IS TACTICAL, COLLECTIBLE AND MADE TO UNBOX."
+    },
+    {
+      "type": "image_picker",
+      "id": "banner_image",
+      "label": "Banner Product Image"
+    },
+    {
+      "type": "url",
+      "id": "email_form_action",
+      "label": "Email Form Action URL"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slider_item",
+      "name": "Product Slider Item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "slider_image",
+          "label": "Slider Product Image"
+        },
+        {
+          "type": "text",
+          "id": "slider_title",
+          "label": "Slider Title"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": "RSNL Landing"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="main-content">
+  <header class="main-header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo-main">
+          {% if section.settings.logo %}
+            <a href="{{ shop.url }}">
+              <img src="{{ section.settings.logo | img_url: '300x' }}" alt="logo">
+            </a>
+          {% endif %}
+        </div>
+        <div class="counter-main">
+          <div class="offer-counter">
+            <h3>{{ section.settings.kickstarter_text }}</h3>
+            <div id="countdown">00:00:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="banner-sec">
+    <div class="custom-container">
+      <div class="banner-content">
+        <div class="banner-desc">
+          <div class="bar-title">
+            <h4 class="sub-title">{{ section.settings.banner_subtitle }}</h4>
+            <div class="border-line"></div>
+          </div>
+          <h1 class="main-title">{{ section.settings.banner_title }}</h1>
+          <h5 class="innter-desc">{{ section.settings.banner_desc }}</h5>
+          <div class="form">
+            <form action="{{ section.settings.email_form_action }}" method="post">
+              <input type="email" name="email" placeholder="ENTER YOUR EMAIL*" required>
+              <input class="button-design" type="submit" value="SECURE EARLY ACCESS">
+            </form>
+          </div>
+        </div>
+        {% if section.settings.banner_image %}
+          <div class="product-img">
+            <img src="{{ section.settings.banner_image | img_url: '800x' }}" alt="product">
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Slider -->
+  <section class="feeling-sec">
+    <div class="product-slider">
+      <div class="custom-container">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            {% for block in section.blocks %}
+              <div class="swiper-slide">
+                <div class="product-img">
+                  <a href="#">
+                    <img src="{{ block.settings.slider_image | img_url: '500x' }}" alt="{{ block.settings.slider_title }}">
+                  </a>
+                  <h2 class="sec-title">{{ block.settings.slider_title }}</h2>
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  // Countdown Script
+  var targetDate = new Date("{{ section.settings.countdown_date }}").getTime();
+  var x = setInterval(function() {
+    var now = new Date().getTime();
+    var distance = targetDate - now;
+
+    if (distance <= 0) {
+      document.getElementById("countdown").innerHTML = "LAUNCHED!";
+      clearInterval(x);
+    } else {
+      var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      hours = (hours < 10) ? "0" + hours : hours;
+      minutes = (minutes < 10) ? "0" + minutes : minutes;
+      seconds = (seconds < 10) ? "0" + seconds : seconds;
+
+      document.getElementById("countdown").innerHTML =
+        hours + ":" + minutes + ":" + seconds;
+    }
+  }, 1000);
+</script>

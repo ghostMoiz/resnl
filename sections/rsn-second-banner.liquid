@@ -1,0 +1,206 @@
+<section class="second-slider">
+  <div class="custom-container">
+    <div class="stay-ready">
+      <h2 class="sec-title">{{ section.settings.main_title }}</h2>
+      <h5 class="innter-desc">{{ section.settings.sub_title }}</h5>
+
+      <!-- Swiper -->
+      <div id="product-custom-slider" class="swiper product_swiper">
+        <div class="swiper-wrapper">
+          {% for block in section.blocks %}
+  <div class="swiper-slide">
+    <div class="product-desc">
+<div class="product-video">
+  {% if block.settings.gif_url != blank %}
+    <img 
+      src="{{ block.settings.gif_url }}" 
+      alt="{{ block.settings.title | escape }}" 
+      class="svg-upload"
+      width="500">
+  {% endif %}
+</div>
+
+
+
+      {% if block.settings.link != blank %}
+        <a href="{{ block.settings.link }}">
+      {% endif %}
+        {% if block.settings.image != blank %}
+          <img 
+            src="{{ block.settings.image | image_url: width: 800 }}" 
+            alt="{{ block.settings.title | escape }}" 
+            width="800" 
+            height="auto">
+        {% endif %}
+      {% if block.settings.link != blank %}
+        </a>
+      {% endif %}
+      <div class="product-info p-relative">
+        <div class="p-abs">
+          <div class="slid-content">
+            <!-- Dynamic underline color -->
+            <h3 style="--underline-color: {{ block.settings.underline_color }}">{{ block.settings.title }}</h3>
+            <h4>{{ block.settings.subtitle }}</h4>
+            <p>{{ block.settings.description }}</p>
+            <!-- Dynamic text color -->
+            <h5 class="innter-desc" style="color: {{ block.settings.text_color }}">{{ block.settings.extra_text }}</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endfor %}
+
+        </div>
+
+        <!-- Navigation Arrows -->
+        <div class="navigation-main-secnd">
+          <div class="swiper-button-next"><span class="left-angle"></span></div>
+          <div class="swiper-button-prev"><span class="right-angle"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lets-talk">
+    <div class="custom-container">
+      <div class="lets-talk-desc">
+        <div class="talk-desc">
+          <div class="bar-title">
+            <h4 class="sub-title">{{ section.settings.bottom_subtitle }}</h4>
+            <div class="border-line"><span></span></div>
+          </div>
+          <h2 class="sec-title custom-sec-title-mb">{{ section.settings.bottom_title }}</h2>
+          <h5 class="innter-desc custom-innter-desc-mb">{{ section.settings.bottom_text1 }}</h5>
+          <h5 class="innter-desc white margin-s custom-innter-desc-mb">{{ section.settings.bottom_text2 }}</h5>
+        </div>
+        <div class="lets-img">
+          {% if section.settings.bottom_image != blank %}
+            <img 
+              src="{{ section.settings.bottom_image | image_url: width: 1000 }}" 
+              alt="lets-image" 
+              width="1000" 
+              height="auto">
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Second Slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "STAY READY"
+    },
+    {
+      "type": "text",
+      "id": "sub_title",
+      "label": "Sub Title",
+      "default": "THREE SCENTS. ONE MISSION."
+    },
+    {
+      "type": "text",
+      "id": "bottom_subtitle",
+      "label": "Bottom Subtitle",
+      "default": "THE RSNL GX"
+    },
+    {
+      "type": "text",
+      "id": "bottom_title",
+      "label": "Bottom Title",
+      "default": "LET’S TALK ABOUT THE CORE"
+    },
+    {
+      "type": "text",
+      "id": "bottom_text1",
+      "label": "Bottom Text 1",
+      "default": "SNAPS IN. POPS OUT."
+    },
+    {
+      "type": "text",
+      "id": "bottom_text2",
+      "label": "Bottom Text 2",
+      "default": "FULLY FUNCTIONAL SOLO."
+    },
+    {
+      "type": "image_picker",
+      "id": "bottom_image",
+      "label": "Bottom Image"
+    }
+  ],
+  "blocks": [
+  {
+    "type": "slide",
+    "name": "Slide",
+    "settings": [
+      {
+        "type": "url",
+        "id": "link",
+        "label": "Product Link"
+      },
+     {
+  "type": "url",
+  "id": "gif_url",
+  "label": "GIF Uploader",
+  "info": "Upload your GIF in Settings > Files and paste the link here."
+},
+
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Product Image"
+      },
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Title",
+        "default": "PULSE"
+      },
+      {
+        "type": "text",
+        "id": "subtitle",
+        "label": "Subtitle",
+        "default": "FRESH. ENERGIZED. TACTICAL."
+      },
+      {
+        "type": "textarea",
+        "id": "description",
+        "label": "Description",
+        "default": "Made to move—gym sessions, hikes, and on the go."
+      },
+      {
+        "type": "text",
+        "id": "extra_text",
+        "label": "Extra Text",
+        "default": "Mint, green herbs, cool ozone."
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Text Color",
+        "default": "#cf0"
+      },
+      {
+        "type": "color",
+        "id": "underline_color",
+        "label": "Underline Color",
+        "default": "#cf0"
+      }
+    ]
+  }
+],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": "Second Slider",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

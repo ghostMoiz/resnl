@@ -1,0 +1,156 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "video_MjGit8": {
+      "type": "video",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video": "shopify://files/videos/video-feature-03.mp4",
+        "video_url": "",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "choose_product_by_color_XdBMbM": {
+      "type": "choose-product-by-color",
+      "blocks": {
+        "choose_color_product_DreEYc": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/Untitled-3.png",
+            "card-heading": "OG Black"
+          }
+        },
+        "choose_color_product_8m69kT": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/Untitled-4.png",
+            "card-heading": "conquest"
+          }
+        },
+        "choose_color_product_F4GfGJ": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/product-2.jpg",
+            "card-heading": "Blue"
+          }
+        },
+        "choose_color_product_8hCpfH": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/product-4.jpg",
+            "card-heading": "Red"
+          }
+        },
+        "choose_color_product_Tbwz8Y": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/product-5.jpg",
+            "card-heading": "White"
+          }
+        }
+      },
+      "block_order": [
+        "choose_color_product_DreEYc",
+        "choose_color_product_8m69kT",
+        "choose_color_product_F4GfGJ",
+        "choose_color_product_8hCpfH",
+        "choose_color_product_Tbwz8Y"
+      ],
+      "settings": {
+        "heading": "Choose Your Color"
+      }
+    },
+    "feature_section_YjLhP9": {
+      "type": "feature-section",
+      "settings": {
+        "sub-heading": "DESIGNED WITH PURPOSE",
+        "heading": "Built for action",
+        "description": "<p>You just scored the RSNL G1—our flagship fragrance system.  Designed with purpose and built for action.<br/>Smooth. Tactical. Customizable. This isn’t some drugstore body spray—it’s weaponized personal care designed to hit hard and turn heads. Remember the rush of unboxing a new action figure as a kid?<br/>Yeah. That feeling. We’re bringing it back.</p><p>RSNL blends performance, nostalgia, and bold design into a collectible experience that upgrades your routine—and your shelf. You’ll smell sharp, feel confident, and unbox that core memory every time. <strong>Stay lethal.</strong></p>",
+        "feature-img": "shopify://shop_images/Untitled-5.png",
+        "feature-point-1": "BAD-ASS DESIGN",
+        "feature-point-2": "INTERCHANGABLE SCENTS",
+        "feature-point-3": "TACTICAL FEEL",
+        "feature-point-4": "THE VERY BEST MATERIALS"
+      }
+    },
+    "closer_look_section_R7aH73": {
+      "type": "closer-look-section",
+      "settings": {
+        "closer-img": "shopify://shop_images/rsnl_explode.png",
+        "sub-heading": "LET’S BREAK IT DOWN",
+        "heading": "A closer look",
+        "description": "<p>RSNL is blazing a new trail in the world of fragrance, with the first and only, interchangeable delivery system! We will be offering a wide range of colorways and fragrances, so you can mix and match till your hearts content.</p>",
+        "btn-url": "#",
+        "btn-label": "RESERVE YOURS FOR $1.00"
+      }
+    },
+    "home_footer_EERUxa": {
+      "type": "home-footer",
+      "blocks": {
+        "social_list_dgHhFU": {
+          "type": "social-list",
+          "settings": {
+            "social-url": "#",
+            "social-media-icon": "shopify://shop_images/fb-icon.png",
+            "icon-alt": "Facebook"
+          }
+        },
+        "social_list_JhwaMm": {
+          "type": "social-list",
+          "settings": {
+            "social-url": "#",
+            "social-media-icon": "shopify://shop_images/yt-icon.png",
+            "icon-alt": "Youtube"
+          }
+        },
+        "social_list_Eyfg8k": {
+          "type": "social-list",
+          "settings": {
+            "social-url": "#",
+            "social-media-icon": "shopify://shop_images/insta-icon.png",
+            "icon-alt": "Instagram"
+          }
+        }
+      },
+      "block_order": [
+        "social_list_dgHhFU",
+        "social_list_JhwaMm",
+        "social_list_Eyfg8k"
+      ],
+      "settings": {
+        "mission-heading": "Our mission",
+        "mission-description": "<p>RSNL is on a mission to weaponize personal care—fusing premium ingredients, tactical design, and nostalgic energy into high-performance, collectible products that transform daily routines into experiences worth unboxing. We’re reinventing the category for the next generation—blending style, substance, and storytelling into every touchpoint, and building a brand that hits different at every level.</p><p><strong>Designed with purpose. Built for action.</strong></p>",
+        "follow-heading": "Follow us"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "video_MjGit8",
+    "choose_product_by_color_XdBMbM",
+    "feature_section_YjLhP9",
+    "closer_look_section_R7aH73",
+    "home_footer_EERUxa"
+  ]
+}

@@ -1,0 +1,42 @@
+<footer class="new-footer-section">
+    <div class="container">
+        <div class="new-footer-wrapper">
+          <div class="copyright-text">
+            <span>{{ section.settings.copyrighttext }}</span>
+          </div>
+          <div class="footer-nav">
+            <a href="{{ section.settings.nav-url }}">{{section.settings.nav-text  }}</a>
+          </div>
+        </div>
+    </div>
+</footer>
+
+
+
+{% schema %}
+  {
+    "name": "New Footer",
+    "settings": [
+      {
+        "type": "text",
+        "id": "copyrighttext",
+        "label": "Copyright Text"
+      },
+      {
+        "type": "text",
+        "id": "nav-text",
+        "label": "Nav Label"
+      },
+      {
+        "type": "url",
+        "id": "nav-url",
+        "label": "Nav"
+      }
+    ],
+    "presets": [
+      {
+        "name": "New Footer"
+      }
+    ]
+  }
+{% endschema %}

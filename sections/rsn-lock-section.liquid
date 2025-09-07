@@ -1,0 +1,114 @@
+<section class="lock-sec">
+  <div class="banner-lime">
+    <div class="bar-title">
+      <div class="border-line max-width"><span></span></div>
+      <h2 class="sec-title">{{ section.settings.title }}</h2>
+      <div class="border-line"><span></span></div>
+    </div>
+  </div>
+
+  <div class="loch-three-wraper">
+    <div class="video-lock load">
+      {% if section.settings.heading != blank %}
+        <h3>{{ section.settings.heading }}</h3>
+      {% endif %}
+
+      <div class="lock-image-sec" style="padding-top:57px;">
+        {%- if section.settings.desktop_gif_url != blank -%}
+          <img 
+            src="{{ section.settings.desktop_gif_url }}" 
+            alt="Desktop GIF"
+            class="desktop-img"
+          >
+        {%- elsif section.settings.desktop_image != blank -%}
+          <img 
+            src="{{ section.settings.desktop_image | image_url: width: 1600 }}" 
+            alt="Desktop Image"
+            width="{{ section.settings.desktop_image.width }}"
+            height="{{ section.settings.desktop_image.height }}"
+            class="desktop-img"
+          >
+        {%- endif -%}
+
+        {%- if section.settings.mobile_gif_url != blank -%}
+          <img 
+            src="{{ section.settings.mobile_gif_url }}" 
+            alt="Mobile GIF"
+            class="mobile-img"
+          >
+        {%- elsif section.settings.mobile_image != blank -%}
+          <img 
+            src="{{ section.settings.mobile_image | image_url: width: 800 }}" 
+            alt="Mobile Image"
+            width="{{ section.settings.mobile_image.width }}"
+            height="{{ section.settings.mobile_image.height }}"
+            class="mobile-img"
+          >
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.desktop-img {
+  width: 100%;
+  display: block;
+}
+.mobile-img {
+  width: 100%;
+  display: none;
+}
+@media (max-width: 768px) {
+  .desktop-img { display: none; }
+  .mobile-img { display: block; }
+}
+</style>
+
+{% schema %}
+{
+  "name": "Lock N Load",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "LOCK N’ LOAD!"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "LOAD"
+    },
+    {
+      "type": "image_picker",
+      "id": "desktop_image",
+      "label": "Desktop Fallback Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile Fallback Image"
+    },
+    {
+      "type": "url",
+      "id": "desktop_gif_url",
+      "label": "Desktop GIF URL",
+      "info": "Upload a GIF in Settings > Files, then paste the URL here."
+    },
+    {
+      "type": "url",
+      "id": "mobile_gif_url",
+      "label": "Mobile GIF URL",
+      "info": "Upload a GIF in Settings > Files, then paste the URL here."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lock N Load",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

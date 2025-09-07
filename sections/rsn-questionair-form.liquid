@@ -1,0 +1,225 @@
+{% comment %}
+GX Multi-Question Form – Shopify Section
+Supports dynamic question duplication with options & checkmark image.
+{% endcomment %}
+
+<section class="gx-form-sec" style="--gx-accent:#CCFF00;">
+  <!-- Load Rajdhani -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <div class="gx-wrap">
+    <div class="gx-head">
+      {% if section.settings.headline != blank %}
+        <h2 class="gx-eyebrow">{{ section.settings.headline }} <div class="bar-line"><span></span></div></h2>
+      {% endif %}
+      {% if section.settings.intro_text != blank %}
+        <p class="gx-intro">{{ section.settings.intro_text }}</p>
+      {% endif %}
+    </div>
+
+    {% form 'contact', id: 'gx-question-form' %}
+      <div class="gx-field gx-inline">
+        <label for="gx-email" class="sr-only">Email</label>
+        <input type="email" id="gx-email" name="contact[email]" placeholder="Your email (optional)" {% if section.settings.require_email %}required{% endif %}>
+      </div>
+
+      <!-- Question Blocks -->
+      <div id="gx-questions">
+        {% for block in section.blocks %}
+          <div class="gx-question-wrap" data-question="{{ block.settings.question }}">
+            <h4 class="gx-question-title">{{ block.settings.question }}</h4>
+            <div class="gx-checkgroup">
+              {% assign opts = block.settings.options | split: '|' %}
+              {% for opt in opts %}
+                {% assign opt_id = 'gxopt-' | append: forloop.index0 | append: '-' | append: block.id %}
+                <label class="gx-check" for="{{ opt_id }}">
+                  <input
+                    id="{{ opt_id }}"
+                    type="checkbox"
+                    class="gx-check-input"
+                    name="gx_{{ block.id }}[]"
+                    value="{{ opt | strip }}"
+                  >
+                  <span class="gx-box"></span>
+                  <span class="gx-label">{{ opt | strip }}</span>
+                </label>
+              {% endfor %}
+            </div>
+          </div>
+        {% endfor %}
+
+      </div>
+
+      <!-- Add Question Button -->
+
+      <!-- Hidden field for compiled message -->
+      <textarea name="contact[body]" id="gx-body" class="sr-only" aria-hidden="true"></textarea>
+
+      {% if section.settings.subject_prefix != blank %}
+        <input type="hidden" name="contact[tags]" value="{{ section.settings.subject_prefix | escape }}">
+      {% endif %}
+      <div class="submit_btn">
+      <button class=" button-design" type="submit">{{ section.settings.button_text }}</button>
+            </div>
+      {% if form.posted_successfully? %}
+        <p class="gx-success">Thanks! Your feedback has been sent.</p>
+      {% elsif form.errors %}
+        <p class="gx-error">Please check the form and try again.</p>
+      {% endif %}
+    {% endform %}
+  </div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const form = document.getElementById("gx-question-form");
+  const hiddenField = document.getElementById("gx-body");
+
+  form.addEventListener("submit", function(e) {
+    let summary = "";
+
+    // Loop through each question block
+    const questionBlocks = document.querySelectorAll(".gx-question-wrap");
+    questionBlocks.forEach(block => {
+      const question = block.dataset.question;
+      const checkedOptions = block.querySelectorAll(".gx-check-input:checked");
+
+      if (checkedOptions.length > 0) {
+        summary += question + ":\n";
+        checkedOptions.forEach(opt => {
+          summary += " - " + opt.value + "\n";
+        });
+        summary += "\n";
+      }
+    });
+
+    // Put summary into hidden field
+    hiddenField.value = summary;
+
+    // If summary is empty, stop submission and show error
+    if (summary.trim() === "" && !form.querySelector("#gx-email").value) {
+      e.preventDefault();
+      alert("Please answer at least one question or provide your email.");
+    }
+  });
+});
+</script>
+
+  <style>
+    h2.gx-eyebrow {display: inline-flex;align-items: center;    justify-content: space-between;}
+
+h2.gx-eyebrow .bar-line {
+    background-color: #fff;
+    width: 49%;
+}
+.submit_btn {
+    text-align: center;
+}
+
+.submit_btn button.button-design {
+    width: 250px;
+}
+    .gx-form-sec{font-family:'Rajdhani',sans-serif;background:#0b0b0b;color:#fff;}
+    .gx-wrap{max-width:1400px;margin:0 auto;padding:56px 20px;}
+    .gx-head{display:grid;gap:12px;margin-bottom:28px;}
+    .gx-eyebrow{font-weight:700;font-size:70px;line-height:1;margin:0;color:#fff;}
+    .gx-intro{font-size:22px;color:#ccc;margin-top:6px;}
+    .gx-field input[type="email"]{width:100%;max-width:420px;background:#101010;border:1px solid #2a2a2a;border-radius:12px;padding:14px 16px;font-size:18px;color:#fff;outline:none;margin-bottom:26px;}
+    .gx-field input[type="email"]::placeholder{color:#9a9a9a;}
+
+    .gx-question-wrap{margin-bottom:36px;padding:20px;border-radius:12px;}
+    .gx-question-title{font-size:48px;font-weight:700;margin-bottom:16px;color:#ccff00;text-decoration: underline;}
+    .gx-checkgroup{display:grid;gap:16px;}
+    .gx-check{display:flex;align-items:center;gap:18px;cursor:pointer;}
+    .gx-check-input{position:absolute;opacity:0;pointer-events:none;}
+    .gx-box{
+      width:48px;height:48px;flex:0 0 48px;display:inline-block;
+      background-image:url({{ section.settings.checkbox_border | image_url: width: 200 }});
+      background-size:contain;background-repeat:no-repeat;background-position:center;
+      position:relative;
+    }
+    .gx-check-input:checked + .gx-box::after{
+      content:"";
+      position:absolute;top:50%;left:50%;
+      width:28px;height:28px;
+      background:url({{ section.settings.checkbox_check | image_url: width: 100 }}) no-repeat center center / contain;
+      transform:translate(-50%,-50%);
+    }
+    .gx-label{font-size:44px;line-height:1;font-weight:700;}
+    .gx-duplicate-btn,.gx-remove-btn{
+      background:#fff;color:#000;padding:10px 14px;border-radius:8px;font-size:16px;margin-top:12px;
+      cursor:pointer;border:0;display:inline-block;
+    }
+    .gx-remove-btn{background:#ff4f4f;color:#fff;}
+
+    .gx-submit{
+      display:inline-block;border:0;border-radius:16px;padding:14px 22px;
+      font-size:20px;font-weight:700;letter-spacing:.02em;
+      background:var(--gx-accent);color:#000;box-shadow:0 0 0 2px #000 inset;transition:transform .08s ease;margin-top:24px;
+    }
+    .gx-submit:active{transform:translateY(1px);}
+    .gx-success,.gx-error{margin-top:16px;font-size:18px;}
+    .gx-success{color:#b8ff4f;}
+    .gx-error{color:#ff6767;}
+
+    .sr-only{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.gx-form-sec{
+   background: url("https://cdn.shopify.com/s/files/1/0621/8783/1343/files/new_Questionair_Desktop_Background_1.png?v=1756708301");
+  background-size: 100% 100%;
+  padding: 80px 20px;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.bottom_image_gx{
+ margin-top: 80px;
+ margin-bottom: 40px;
+}
+    @media (max-width: 980px){
+      .gx-eyebrow{font-size:42px;}
+      .gx-question-title{font-size:28px;}
+      .gx-label{font-size:22px;}
+    }
+    @media (max-width: 600px){
+      .gx-wrap{padding:40px 16px;}
+      .gx-eyebrow{font-size:36px;}
+      .gx-question-title{font-size:24px;}
+      .gx-label{font-size:20px;}
+      .gx-box{width:38px;height:38px;}
+      .gx-submit{width:100%;}
+    }
+  </style>
+</section>
+  <img src="https://cdn.shopify.com/s/files/1/0621/8783/1343/files/Questionaire_Desktop_Footer.svg?v=1756703823" width="100%" height="auto" class="bottom_image_gx">
+
+{% schema %}
+{
+  "name": "GX Multi-Question Form",
+  "settings": [
+    { "type": "text", "id": "headline", "label": "Heading", "default": "If You Have A Sec" },
+    { "type": "text", "id": "intro_text", "label": "Intro Text", "default": "Please tell us why you didn’t reserve the GX." },
+    { "type": "text", "id": "button_text", "label": "Button text", "default": "Send" },
+    { "type": "checkbox", "id": "require_email", "label": "Require email field", "default": false },
+    { "type": "image_picker", "id": "checkbox_border", "label": "Checkbox border image" },
+    { "type": "image_picker", "id": "checkbox_check", "label": "Checkbox check image" },
+    { "type": "text", "id": "subject_prefix", "label": "Tag (appears with submission)", "default": "GX Feedback" }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question Text", "default": "What is the reason you didn’t reserve the GX?" },
+        { "type": "textarea", "id": "options", "label": "Options (separate with |)", "default": "Too expensive | Not sure about the quality | Positive reviews/testimonials | Exclusive early-bird perks" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "GX Multi-Question Form",
+      "blocks": [
+        { "type": "question", "settings": { "question": "What is the reason you didn’t reserve the GX?", "options": "Too expensive | Not sure about the quality | Positive reviews/testimonials | Exclusive early-bird perks" } },
+        { "type": "question", "settings": { "question": "What would make you reserve it?", "options": "Lower price | Better warranty | More colors | Faster shipping" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

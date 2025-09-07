@@ -1,0 +1,77 @@
+    .main-header.sticky #countdown, #countdown{
+   color:black;
+       font-size: 3rem;
+}
+.counter-main{
+gap:8px;
+
+}
+    .built-desc h4.sub-title {
+        font-weight:600;
+    }
+.offer-counter{
+    flex:1;
+    text-align:end;
+}
+    .main-header.sticky h3, .offer-counter h3{
+    font-size:3rem;
+    
+}
+.header-content{
+    justify-content:center;
+}
+ @media only screen and (max-width: 1381px) {
+.logo-main{
+
+  width: 61%;
+}
+.counter-main{
+             width: 38%;
+    
+}
+ }
+ @media only screen and (max-width: 1245px) {
+        .main-header.sticky h3, .main-header.sticky, .offer-counter h3,.main-header.sticky #countdown,#countdown {
+  font-size: 2rem;
+    
+}
+
+
+ }
+ @media only screen and (max-width: 1075px) {
+        .logo-main {
+        width: 46%;
+    }
+        .offer-counter h3, #countdown {
+        font-size: 1.8rem;
+    }
+ }
+ @media only screen and (max-width: 991px) {
+    .logo-main {
+        width: 53%;
+    }
+        .counter-main {
+        width: 43%;
+    }
+ }
+  @media only screen and (max-width: 768px) {
+      .logo-main {
+        width: 40%;
+    }
+        .counter-main {
+        width: 60%;
+    }
+    .main-header.sticky h3,.main-header.sticky #countdown, #countdown , .offer-counter h3 {
+    font-size:1.3rem;
+    
+}
+
+  }
+    @media only screen and (max-width: 575px) {
+#countdown{
+    width:fit-content;
+}
+    .main-header.sticky h3, .main-header.sticky #countdown, #countdown, .offer-counter h3 {
+        font-size: 1rem;
+    }
+    }

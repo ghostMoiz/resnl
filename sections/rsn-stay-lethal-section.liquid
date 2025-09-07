@@ -1,0 +1,74 @@
+<section class="stay-lethar cstm-lethar">
+  <div class="bg-image">
+    {% if section.settings.bg_image != blank %}
+      <img 
+        src="{{ section.settings.bg_image | image_url: width: 1600 }}" 
+        alt="{{ section.settings.bg_image.alt | escape }}" 
+        loading="lazy">
+    {% endif %}
+  </div>
+  <div class="custom-container">
+    <div class="banner-content">
+      <div class="banner-desc cstm-popper-gif">
+        <h1 class="main-title">{{ section.settings.heading }}</h1>
+      </div>
+      <div class="slider mb-block">
+    <div class="slider-tracks">
+      <p class="limited-drop-p">
+        LIMITED DROPS.<br>
+EXCLUSIVE PERKS.<br>
+EARLY BACKER REWARDS.
+      </p>
+    </div>
+  </div>
+      <div class="product-img">
+        <div class="form">
+          <form method="post" action="/contact#newsletter" accept-charset="UTF-8" class="newsletter-form">
+            <input type="hidden" name="form_type" value="customer">
+            <input type="hidden" name="utf8" value="✓">
+            <input 
+              type="email" 
+              name="contact[email]" 
+              placeholder="ENTER YOUR EMAIL*" 
+              required>
+            <input 
+              class="button-design" 
+              type="submit" 
+              value="SECURE EARLY ACCESS">
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="slider mb-none">
+    <div class="slider-track">
+      {{ section.settings.slider_text }}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Stay Lethal Section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Main Heading",
+      "default": "STAY LETHAL"
+    },
+    {
+      "type": "text",
+      "id": "slider_text",
+      "label": "Slider Text",
+      "default": "LIMITED DROPS • EXCLUSIVE PERKS • EARLY BACKER REWARD • LIMITED DROPS • EXCLUSIVE PERKS • EARLY BACKER REWARD"
+    }
+  ]
+}
+{% endschema %}
+

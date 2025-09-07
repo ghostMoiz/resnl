@@ -1,0 +1,127 @@
+<section class="feature-section build-feature-section">
+    <div class="container">
+        <div class="feature-wrapper">
+            <div class="featire-left-info">
+                <div class="feature-info-content">
+                  {% if section.settings.sub-heading != blank %}
+                    <span>{{ section.settings.sub-heading }}</span>
+                  {% endif %}
+                  {% if section.settings.heading != blank %}
+                    <h2>{{ section.settings.heading }}</h2>
+                  {% endif %}
+                   <div class="beapart-right-form">
+                       <div style="margin:0 auto;" class="pxFormGenerator" id="vPUDxvEbHxBm9UyIjaegCA"></div> 
+                  </div>
+                </div>
+            </div>
+            <div class="feature-right-right">
+                <figure>
+                   <!-- {% if section.settings.feature-img != blank %}
+                    <img src="{{ section.settings.feature-img | img_url: '1920x' }}" alt="Feature Image">
+                   {% endif %} -->
+                  <video loop="loop" autoplay="" playsinline="" muted="" preload="none">
+                      <source src="https://cdn.shopify.com/videos/c/o/v/576305eed4874829a45a4e1c388f5667.mp4" type="video/mp4">
+                  </video>
+                </figure>
+                <!-- <div class="feature-points">
+                    {% if section.settings.feature-point-1 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-1 }}</h4>
+                    </div>
+                    {% endif %}
+
+                  {% if section.settings.feature-point-2 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-2 }}</h4>
+                    </div>
+                  {% endif %}
+
+                  {% if section.settings.feature-point-3 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-3 }}</h4>
+                    </div>
+                  {% endif %}
+
+                 {% if section.settings.feature-point-4 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-4 }}</h4>
+                    </div>
+                  {% endif %}
+
+                 {% if section.settings.feature-point-5 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-5 }}</h4>
+                    </div>
+                  {% endif %}
+
+                 {% if section.settings.feature-point-6 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-6 }}</h4>
+                    </div>
+                  {% endif %}
+                </div> -->
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+{% schema %}
+  {
+    "name": "Build Feature Section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "sub-heading",
+        "label": "Sub Heading"
+      },
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "image_picker",
+        "id": "feature-img",
+        "label": "Feature Image"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-1",
+        "label": "Feature 1"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-2",
+        "label": "Feature 2"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-3",
+        "label": "Feature 3"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-4",
+        "label": "Feature 4"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-5",
+        "label": "Feature 5"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-6",
+        "label": "Feature 6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Build Feature Section",
+      }
+    ]
+  }
+{% endschema %}

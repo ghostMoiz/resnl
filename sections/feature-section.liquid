@@ -1,0 +1,107 @@
+<section class="feature-section">
+    <div class="container">
+        <div class="feature-wrapper">
+            <div class="featire-left-info">
+                <div class="feature-info-content">
+                  {% if section.settings.sub-heading != blank %}
+                    <h3>{{ section.settings.sub-heading }}</h3>
+                  {% endif %}
+                  {% if section.settings.heading != blank %}
+                    <h2>{{ section.settings.heading }}</h2>
+                  {% endif %}
+                   {% if section.settings.description != blank %}
+                    {{ section.settings.description }}
+                  {% endif %}
+                </div>
+            </div>
+            <div class="feature-right-right">
+                <figure>
+                   {% if section.settings.description != blank %}
+                    <img src="{{ section.settings.feature-img | img_url: '1920x' }}" alt="Feature Image">
+                   {% endif %}
+                </figure>
+                <div class="feature-points">
+                    {% if section.settings.feature-point-1 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-1 }}</h4>
+                    </div>
+                    {% endif %}
+
+                  {% if section.settings.feature-point-2 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-2 }}</h4>
+                    </div>
+                  {% endif %}
+
+                  {% if section.settings.feature-point-3 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-3 }}</h4>
+                    </div>
+                  {% endif %}
+
+                 {% if section.settings.feature-point-4 != blank %}
+                    <div class="feature-point">
+                        <h4>{{ section.settings.feature-point-4 }}</h4>
+                    </div>
+                  {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+{% schema %}
+  {
+    "name": "Feature Section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "sub-heading",
+        "label": "Sub Heading"
+      },
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      },
+      {
+        "type": "image_picker",
+        "id": "feature-img",
+        "label": "Feature Image"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-1",
+        "label": "Feature 1"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-2",
+        "label": "Feature 2"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-3",
+        "label": "Feature 3"
+      },
+      {
+        "type": "text",
+        "id": "feature-point-4",
+        "label": "Feature 4"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Feature Section",
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,44 @@
+<footer class="footer">
+  <div class="custom-container">
+  <div class="bar-title privacy">
+    <a href="{{ section.settings.privacy_link }}">{{ section.settings.privacy_text }}</a>
+    <div class="border-line"><span></span></div>
+    <p class="sec-title">
+      {{ section.settings.footer_text }}
+    </p>
+  </div>
+    </div>
+    
+
+</footer>
+
+{% schema %}
+{
+  "name": "Custom Footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "footer_text",
+      "label": "Footer Text",
+      "default": "Copyright © 2025 RSNL"
+    },
+    {
+      "type": "text",
+      "id": "privacy_text",
+      "label": "Privacy Link Text",
+      "default": "Privacy Policy"
+    },
+    {
+      "type": "url",
+      "id": "privacy_link",
+      "label": "Privacy Policy URL"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Footer",
+      "category": "Footer"
+    }
+  ]
+}
+{% endschema %}

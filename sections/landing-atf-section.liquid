@@ -1,0 +1,128 @@
+<div class="page-width">
+  <div class="landing-atf-inner">
+    <div class="landing-atf-left">
+     {% if section.settings.atf-img != blank %}
+        <figure>
+          <img src="{{ section.settings.atf-img | img_url: '1920x' }}" alt="Product Image" />
+        </figure>
+      {% endif %}
+
+      {% if section.settings.video != blank %}
+        <video loop="loop" autoplay="" playsinline="" muted="" preload="none" poster="" class="videoautoplay">
+            <source src="{{ section.settings.video }}">
+         </video>
+      {% endif %}
+    </div>
+
+    <div class="landing-atf-right">
+        <div class="atf-heading">
+          {% if section.settings.heading_text %}
+            <h2>{{ section.settings.heading_text }}</h2>
+          {% endif %}
+
+           {% if section.settings.heading_text_main %}
+            <h1>{{ section.settings.heading_text_main }}</h1>
+          {% endif %}
+    
+          {% if section.settings['sub-heading_text'] %}
+            <p>{{ section.settings['sub-heading_text'] }}</p>
+          {% endif %}
+    
+        </div>
+
+      <!-- ATF FORM SECTION -->
+    <div class="atf-form-section">
+       <div style="margin:0 auto;" class="pxFormGenerator" id="lTBrfMNPTmr5kgAxuOFO_g"></div> 
+    </div>
+    </div>
+
+    
+
+    <!-- Dwon arrow -->
+    <!-- <div class="down-arrow">
+      <a href="#shopify-section-template--16776574337071__deal_section_GqWb7P">
+        <img src="https://cdn.shopify.com/s/files/1/0621/8783/1343/files/down-arrow.png?v=1733914024" alt="Down Arrow">
+      </a>
+    </div> -->
+  </div>
+</div>
+
+<!-- <script>
+  var target_date = new Date().getTime() + (1000 * 3600 * 48); // set the countdown date
+  var days, hours, minutes, seconds; // variables for time units
+
+  var countdown = document.getElementById("tiles"); // get tag element
+
+  getCountdown();
+
+  setInterval(function() {
+      getCountdown();
+  }, 1000);
+
+  function getCountdown() {
+
+      // find the amount of "seconds" between now and target
+      var current_date = new Date().getTime();
+      var seconds_left = (target_date - current_date) / 1000;
+
+      days = pad(parseInt(seconds_left / 86400));
+      seconds_left = seconds_left % 86400;
+
+      hours = pad(parseInt(seconds_left / 3600));
+      seconds_left = seconds_left % 3600;
+
+      minutes = pad(parseInt(seconds_left / 60));
+      seconds = pad(parseInt(seconds_left % 60));
+
+      // format countdown string + set tag value
+      countdown.innerHTML = "<span>" + days + "</span><span>" + hours + "</span><span>" + minutes + "</span><span>" + seconds + "</span>";
+  }
+
+  function pad(n) {
+      return (n < 10 ? '0' : '') + n;
+  }
+</script> -->
+
+{% schema %}
+{
+  "name": "Landing ATF",
+  "class": "landing-atf-section",
+  "settings": [
+      {
+        "type": "image_picker",
+        "id": "atf-img",
+        "label": "Product Image"
+      },
+      {
+        "type": "url",
+        "id": "video",
+        "label": "Video URL:",
+      },
+      {
+        "type": "text",
+        "id": "heading_text_main",
+        "label": "Heading Main",
+        "default": "Default Heading"
+      },
+      {
+        "type": "text",
+        "id": "heading_text",
+        "label": "Heading Text",
+        "default": "Default Heading"
+      },
+      {
+        "type": "text",
+        "id": "sub-heading_text",
+        "label": "Heading Text",
+        "default": "Default Heading"
+      },
+
+  ],
+  "presets": [
+    {
+      "name": "Landing ATF",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

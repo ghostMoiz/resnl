@@ -1,0 +1,34 @@
+<div class="lanidng-heading-logo"> 
+  <div class="container">
+      {% if section.settings.header_logo %}
+        <div class="header-logo">
+            <a href="{{ routes.root_url }}">
+                <img src="{{ section.settings.header_logo | img_url: 'master' }}" alt="RSNL">
+            </a>
+        </div>
+      {% endif %} 
+      <div class="header-right">
+          <p>LAUNCHING ON KICKSTARTER SUMMER 2025</p>
+      </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Landing Logo",
+    "class": "landing-header",
+    "settings": [
+        { 
+          "type": "image_picker",
+          "id": "header_logo",
+          "label": "Header Logo" 
+        }
+    ],
+    "presets": [ 
+      { 
+        "name": "Landing Logo",
+        "category": "Custom" 
+      } 
+    ]
+  }
+{% endschema %}

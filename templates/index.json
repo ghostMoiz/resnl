@@ -1,0 +1,240 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "featured_collection": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "landing_atf_section_zG4wjV": {
+      "type": "landing-atf-section",
+      "settings": {
+        "atf-img": "shopify://shop_images/top-image_84c3f1fc-390b-4fb9-8d44-a245b4d34402.png",
+        "video": "",
+        "heading_text_main": "WEAPONIZED PERSONAL CARE HAS ARRIVED.",
+        "heading_text": "THE RSNL G1",
+        "sub-heading_text": "FRAGRANCE BUILT LIKE GEAR. TACTICAL. COLLECTIBLE. MADE TO UNBOX."
+      }
+    },
+    "video_autoplay_hFVE3x": {
+      "type": "video-autoplay",
+      "settings": {
+        "video": "https://cdn.shopify.com/videos/c/o/v/b56b41d6c5e6472aa34adf7043fea826.mp4"
+      }
+    },
+    "build_feature_section_qNT8pf": {
+      "type": "build-feature-section",
+      "settings": {
+        "sub-heading": "DESIGNED WITH PURPOSE,",
+        "heading": "BUILT FOR ACTION",
+        "feature-img": "shopify://shop_images/G1-Touts-PulseAnimation.gif",
+        "feature-point-1": "Ergo Grip",
+        "feature-point-2": "Color Swap",
+        "feature-point-3": "Load Core",
+        "feature-point-4": "Safety Lock",
+        "feature-point-5": "Trigger Spray",
+        "feature-point-6": "Shockproof"
+      }
+    },
+    "remember_section_4bAgjg": {
+      "type": "remember-section",
+      "settings": {
+        "rich-text": "<p><strong>Remember the rush of unboxing a new action figure as a kid? Yeah. That feeling. We’re bringing it back.</strong> RSNL blends performance, and bold design  into a collectible experience that upgrades your routine and your shelf. You’ll smell sharp, feel confident, and unbox that core memory every time. <strong>Stay lethal.</strong></p>",
+        "right-img": "shopify://shop_images/remember-right-icon.png"
+      }
+    },
+    "choose_product_by_color_jPhGEi": {
+      "type": "choose-product-by-color",
+      "blocks": {
+        "choose_color_product_PcfY4w": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/RSNL_Colors_OG_Black.png",
+            "slider-img-thumb": "shopify://shop_images/color-1.png",
+            "card-heading": "Prime",
+            "video": "https://cdn.shopify.com/videos/c/o/v/7306afc1782144d8999da003cf98cad2.mp4"
+          }
+        },
+        "choose_color_product_6qEHQT": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/RSNL_Colors_Conquest.png",
+            "slider-img-thumb": "shopify://shop_images/color-2.png",
+            "card-heading": "Glade",
+            "video": "https://cdn.shopify.com/videos/c/o/v/5a6c0cd65bfd4839bd759f1e317b1203.mp4"
+          }
+        },
+        "choose_color_product_yRRaTJ": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/RSNL_Colors_Desert_Storm.png",
+            "slider-img-thumb": "shopify://shop_images/color-3.png",
+            "card-heading": "Tremor",
+            "video": "https://cdn.shopify.com/videos/c/o/v/27d0ad35029b4712b7b6d11b2e5d6154.mp4"
+          }
+        },
+        "choose_color_product_kY63cT": {
+          "type": "choose-color-product",
+          "settings": {
+            "slider-img": "shopify://shop_images/RSNL_Colors_BladeRunner.png",
+            "slider-img-thumb": "shopify://shop_images/color-4.png",
+            "card-heading": "Slate",
+            "video": "https://cdn.shopify.com/videos/c/o/v/40f5befd63164ca8a339f3a22182b7e7.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "choose_color_product_PcfY4w",
+        "choose_color_product_6qEHQT",
+        "choose_color_product_yRRaTJ",
+        "choose_color_product_kY63cT"
+      ],
+      "settings": {
+        "heading": "SERIES 1 COLORWAYS"
+      }
+    },
+    "coming_kickstar_section_WGJQyD": {
+      "type": "coming-kickstar-section",
+      "settings": {
+        "heading": "COMING TO KICKSTARTER",
+        "richtext": "<p>Back early to help unlock limited-edition drops, surprise upgrades,<br/>and exclusive RSNL gear.</p>",
+        "subheading": "Available only through our launch campaign."
+      }
+    },
+    "our_mission_section_nHNPa3": {
+      "type": "our-mission-section",
+      "settings": {
+        "small-heading": "FOR THE PEOPLE",
+        "heading": "Our mission",
+        "richtext": "<p>RSNL is on a mission to weaponize personal care—fusing premium ingredients, tactical design, and nostalgic energy into high-performance, collectible products. We’re building a next-gen brand that turns daily routines into experiences that hit different at every level.</p><p><strong>Designed with purpose. Built for action.</strong></p>",
+        "right-bg-img": "shopify://shop_images/our-mission-bg.png"
+      }
+    },
+    "be_a_part_section_LiqpkW": {
+      "type": "be-a-part-section",
+      "settings": {
+        "heading": "BE A PART OF SOMETHING BIG.",
+        "richtext": "<p>LIMITED DROPS.</p><p>EXCLUSIVE PERKS.</p><p>EARLY BACKER REWARDS.</p>"
+      }
+    },
+    "faq_section_jtaaia": {
+      "type": "faq-section",
+      "blocks": {
+        "faqs_EGD4Nk": {
+          "type": "faqs",
+          "settings": {
+            "faq-heading": "1. What makes RSNL different from every other personal care brand?",
+            "faq-list-description": "<p>RSNL is engineered for impact—literally. We’ve weaponized personal care with a bold, collectible, and customizable design built for today’s modern warrior. Premium ingredients. Interchangeable scent cartridges. Eco-friendly. Shockproof. And most importantly—fun to unbox and exciting to use.</p>"
+          }
+        },
+        "faqs_ajhxhe": {
+          "type": "faqs",
+          "settings": {
+            "faq-heading": "2. How does the RSNL G1 work?",
+            "faq-list-description": "<p>The G1 doesn’t just look cool—it’s a fully functional fragrance system with a squeeze-activated spray handle, safety lock, and a removable Core. It’s built tough, travels easy, and hits hard.</p>"
+          }
+        },
+        "faqs_RAH3eR": {
+          "type": "faqs",
+          "settings": {
+            "faq-heading": "3. What scents are launching with the RSNL G1?",
+            "faq-list-description": "<p>We’re dropping three signature RSNL scents:<br/><strong>Work</strong>– Clean, crisp, and built for everyday missions.<br/><strong>Move</strong>– Fresh and active for gym days or on-the-go.<br/><strong>Play</strong>– Bold and magnetic—your wingman for date nights, parties, and clubs.</p>"
+          }
+        },
+        "faqs_dyBpgA": {
+          "type": "faqs",
+          "settings": {
+            "faq-heading": "4. What exactly is the RSNL Core—and how does it work?",
+            "faq-list-description": "<p>The Core is our secret weapon: a replaceable glass fragrance cartridge protected by a durable shell. It clicks into the base of your G1 and stays locked until you’re ready to swap it out. No messy refills, no guesswork—just pop in a new Core and keep going.</p>"
+          }
+        },
+        "faqs_TmYycx": {
+          "type": "faqs",
+          "settings": {
+            "faq-heading": "5. Can I customize my G1?",
+            "faq-list-description": "<p>Absolutely. The G1 is designed to mix and match—colors, Cores, and more. We’re planning limited-edition drops, collabs, and collectible versions to make each grenade feel like yours. Build your RSNL.</p>"
+          }
+        },
+        "faqs_FPRppC": {
+          "type": "faqs",
+          "settings": {
+            "faq-heading": "6. Where is RSNL made?",
+            "faq-list-description": "<p>RSNL products are crafted with care using responsibly sourced ingredients and sustainable packaging. We're working with vetted manufacturing partners to deliver quality without compromise. Final production details will be shared as we get closer to launch.</p>"
+          }
+        },
+        "faqs_6JbN6D": {
+          "type": "faqs",
+          "settings": {
+            "faq-heading": "7. How can I make sure I don’t miss out?",
+            "faq-list-description": "<p>Join the squad. Email subscribers get early access, surprise drops, and exclusive perks. We’re dropping limited-edition colors and collectibles for backers only—don’t sleep on it.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faqs_EGD4Nk",
+        "faqs_ajhxhe",
+        "faqs_RAH3eR",
+        "faqs_dyBpgA",
+        "faqs_TmYycx",
+        "faqs_FPRppC",
+        "faqs_6JbN6D"
+      ],
+      "settings": {
+        "heading": "FAQs"
+      }
+    },
+    "new_footer_fhtwRg": {
+      "type": "new-footer",
+      "settings": {
+        "copyrighttext": "Copyright © 2025 RSNL",
+        "nav-text": "Privacy Policy",
+        "nav-url": "shopify://pages/privacy-policy"
+      }
+    }
+  },
+  "order": [
+    "featured_collection",
+    "landing_atf_section_zG4wjV",
+    "video_autoplay_hFVE3x",
+    "build_feature_section_qNT8pf",
+    "remember_section_4bAgjg",
+    "choose_product_by_color_jPhGEi",
+    "coming_kickstar_section_WGJQyD",
+    "our_mission_section_nHNPa3",
+    "be_a_part_section_LiqpkW",
+    "faq_section_jtaaia",
+    "new_footer_fhtwRg"
+  ]
+}

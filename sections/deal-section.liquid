@@ -1,0 +1,35 @@
+<div class="page-width">
+    <div class="deal-inner">
+       {% if section.settings.heading_text %}
+        <h3>{{ section.settings.heading_text }}</h3>
+         {% endif %} 
+        {{ section.settings.deal_content }}
+    </div>
+</div>
+
+
+
+{% schema %}
+  {
+    "name": "Deal Section",
+    "class": "deal-section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading_text",
+        "label": "Deal Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "deal_content",
+        "label": "Deal Content"
+      },
+    ],
+    "presets": [ 
+      { 
+        "name": "Deal Section",
+        "category": "Custom" 
+      } 
+    ]
+  }
+{% endschema %}

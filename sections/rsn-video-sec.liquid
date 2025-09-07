@@ -1,0 +1,92 @@
+<section class="video-sec">
+  {% if section.settings.video_url != blank %}
+    <div class="video-wrapper" style="position: relative; width: 100%; display: inline-block;">
+      <video 
+        id="customVideo" 
+        autoplay 
+        muted 
+        playsinline  
+        preload="auto" 
+        style="width:100%; height:auto; display:block;">
+        <source src="{{ section.settings.video_url }}" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <!-- Replay Button (hidden initially) -->
+      <button 
+        id="replayBtn" 
+        style="
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, 400%);
+          width: 80px;
+          height: 80px;
+          border: none;
+          border-radius: 50%;
+          background: rgba(255, 255, 255, 0.85);
+          color: black;
+          font-size: 20px;
+          font-weight: bold;
+          cursor: pointer;
+          z-index: 99;
+          display: none;
+        ">
+        ↻
+      </button>
+    </div>
+  {% endif %}
+</section>
+
+<section class="video-img">
+  {% if section.settings.gif_url != blank %}
+    <img src="{{ section.settings.gif_url }}" alt="GIF Image" style="width:100%; height:auto;">
+  {% endif %}
+</section>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    var video = document.getElementById("customVideo");
+    var replayBtn = document.getElementById("replayBtn");
+
+    if (video && replayBtn) {
+      // When video ends -> show replay button
+      video.addEventListener("ended", function() {
+        replayBtn.style.display = "block";
+      });
+
+      // When replay is clicked -> restart video
+      replayBtn.addEventListener("click", function() {
+        video.currentTime = 0;
+        video.play();
+        replayBtn.style.display = "none"; // hide button again
+      });
+    }
+  });
+</script>
+
+
+{% schema %}
+{
+  "name": "Video and GIF Section",
+  "settings": [
+    {
+      "type": "url",
+      "id": "video_url",
+      "label": "MP4 Video URL",
+      "info": "Upload your MP4 in Settings > Files, then paste the URL here."
+    },
+    {
+      "type": "url",
+      "id": "gif_url",
+      "label": "GIF URL",
+      "info": "Upload your GIF in Settings > Files, then paste the URL here."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video + GIF Block"
+    }
+  ]
+}
+{% endschema %}

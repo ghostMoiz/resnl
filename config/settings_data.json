@@ -1,0 +1,776 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "logo_width": 90,
+    "favicon": "shopify://shop_images/favicon.png",
+    "type_header_font": "rajdhani_n4",
+    "heading_scale": 100,
+    "type_body_font": "rajdhani_n4",
+    "body_scale": 100,
+    "page_width": 1200,
+    "spacing_sections": 0,
+    "spacing_grid_horizontal": 8,
+    "spacing_grid_vertical": 8,
+    "animations_reveal_on_scroll": false,
+    "animations_hover_elements": "none",
+    "buttons_border_thickness": 1,
+    "buttons_border_opacity": 100,
+    "buttons_radius": 0,
+    "buttons_shadow_opacity": 0,
+    "buttons_shadow_horizontal_offset": 0,
+    "buttons_shadow_vertical_offset": 4,
+    "buttons_shadow_blur": 5,
+    "variant_pills_border_thickness": 1,
+    "variant_pills_border_opacity": 55,
+    "variant_pills_radius": 40,
+    "variant_pills_shadow_opacity": 0,
+    "variant_pills_shadow_horizontal_offset": 0,
+    "variant_pills_shadow_vertical_offset": 4,
+    "variant_pills_shadow_blur": 5,
+    "inputs_border_thickness": 1,
+    "inputs_border_opacity": 55,
+    "inputs_radius": 0,
+    "inputs_shadow_opacity": 0,
+    "inputs_shadow_horizontal_offset": 0,
+    "inputs_shadow_vertical_offset": 4,
+    "inputs_shadow_blur": 5,
+    "card_style": "standard",
+    "card_image_padding": 0,
+    "card_text_alignment": "left",
+    "card_color_scheme": "scheme-2",
+    "card_border_thickness": 0,
+    "card_border_opacity": 10,
+    "card_corner_radius": 0,
+    "card_shadow_opacity": 0,
+    "card_shadow_horizontal_offset": 0,
+    "card_shadow_vertical_offset": 4,
+    "card_shadow_blur": 5,
+    "collection_card_style": "standard",
+    "collection_card_image_padding": 0,
+    "collection_card_text_alignment": "left",
+    "collection_card_color_scheme": "scheme-2",
+    "collection_card_border_thickness": 0,
+    "collection_card_border_opacity": 10,
+    "collection_card_corner_radius": 0,
+    "collection_card_shadow_opacity": 0,
+    "collection_card_shadow_horizontal_offset": 0,
+    "collection_card_shadow_vertical_offset": 4,
+    "collection_card_shadow_blur": 5,
+    "blog_card_style": "standard",
+    "blog_card_image_padding": 0,
+    "blog_card_text_alignment": "left",
+    "blog_card_color_scheme": "scheme-2",
+    "blog_card_border_thickness": 0,
+    "blog_card_border_opacity": 10,
+    "blog_card_corner_radius": 0,
+    "blog_card_shadow_opacity": 0,
+    "blog_card_shadow_horizontal_offset": 0,
+    "blog_card_shadow_vertical_offset": 4,
+    "blog_card_shadow_blur": 5,
+    "text_boxes_border_thickness": 0,
+    "text_boxes_border_opacity": 10,
+    "text_boxes_radius": 0,
+    "text_boxes_shadow_opacity": 0,
+    "text_boxes_shadow_horizontal_offset": 0,
+    "text_boxes_shadow_vertical_offset": 4,
+    "text_boxes_shadow_blur": 5,
+    "media_border_thickness": 1,
+    "media_border_opacity": 5,
+    "media_radius": 0,
+    "media_shadow_opacity": 0,
+    "media_shadow_horizontal_offset": 0,
+    "media_shadow_vertical_offset": 4,
+    "media_shadow_blur": 5,
+    "popup_border_thickness": 1,
+    "popup_border_opacity": 10,
+    "popup_corner_radius": 0,
+    "popup_shadow_opacity": 5,
+    "popup_shadow_horizontal_offset": 0,
+    "popup_shadow_vertical_offset": 4,
+    "popup_shadow_blur": 5,
+    "drawer_border_thickness": 1,
+    "drawer_border_opacity": 10,
+    "drawer_shadow_opacity": 0,
+    "drawer_shadow_horizontal_offset": 0,
+    "drawer_shadow_vertical_offset": 4,
+    "drawer_shadow_blur": 5,
+    "badge_position": "bottom left",
+    "badge_corner_radius": 40,
+    "sale_badge_color_scheme": "scheme-4",
+    "sold_out_badge_color_scheme": "scheme-3",
+    "brand_headline": "",
+    "brand_description": "<p></p>",
+    "brand_image_width": 100,
+    "social_facebook_link": "",
+    "social_instagram_link": "",
+    "social_youtube_link": "",
+    "social_tiktok_link": "",
+    "social_twitter_link": "",
+    "social_snapchat_link": "",
+    "social_pinterest_link": "",
+    "social_tumblr_link": "",
+    "social_vimeo_link": "",
+    "predictive_search_enabled": true,
+    "predictive_search_show_vendor": false,
+    "predictive_search_show_price": false,
+    "currency_code_enabled": true,
+    "cart_type": "page",
+    "show_vendor": false,
+    "show_cart_note": false,
+    "cart_drawer_collection": "",
+    "cart_color_scheme": "scheme-1",
+    "sections": {
+      "main-password-header": {
+        "type": "main-password-header",
+        "settings": {
+          "color_scheme": "scheme-1"
+        }
+      },
+      "main-password-footer": {
+        "type": "main-password-footer",
+        "settings": {
+          "color_scheme": "scheme-1"
+        }
+      },
+      "rsnl-header": {
+        "type": "rsnl-header",
+        "settings": {
+          "logo_image": "shopify://shop_images/logo.png",
+          "logo_link": "/",
+          "counter_heading": "COMING TO KICKSTARTER:",
+          "countdown_target": "2025-12-31"
+        }
+      },
+      "rsn-banner-sec": {
+        "type": "rsn-banner-sec",
+        "settings": {
+          "sub_title": "THE RSNL GX",
+          "main_title": "WEAPONIZED PERSONAL <br>CARE.",
+          "inner_desc": "A FRAGRANCE THAT IS <span>TACTICAL, <br>COLLECTIBLE AND MADE TO UNBOX.</span>",
+          "enable_form": true,
+          "email_placeholder": "ENTER YOUR EMAIL*",
+          "button_text": "SECURE EARLY ACCESS",
+          "product_image": "shopify://shop_images/TopImage-Grenade_New.png"
+        }
+      },
+      "rsn-video-sec": {
+        "type": "rsn-video-sec",
+        "settings": {
+          "video_url": "https://cdn.shopify.com/videos/c/o/v/8f21880f851445ea910e52b15eff43f2.mp4",
+          "gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/BB-Movie_efd743ed-79a6-4888-a0a0-00f8b245064f.gif?v=1757243124"
+        }
+      },
+      "rsn-built-action": {
+        "type": "rsn-built-action",
+        "settings": {
+          "video_source": "mp4",
+          "mp4_video": "https://cdn.shopify.com/videos/c/o/v/51f6331dc7f04119ba12783310b804c5.mp4",
+          "youtube_url": "",
+          "sub_title": "DESIGNED TO COLLECT",
+          "main_title": "BUILT FOR ACTION",
+          "email_placeholder": "ENTER YOUR EMAIL*",
+          "button_text": "SECURE EARLY ACCESS"
+        }
+      },
+      "rsn-feeling-sec": {
+        "type": "rsn-feeling-sec",
+        "blocks": {
+          "slide_tp7gC4": {
+            "type": "slide",
+            "settings": {
+              "image": "shopify://shop_images/RSNL_GX_Prime_Front_3575ac64-e0ab-4326-9a93-bc8742bad9c1.png",
+              "title": "Prime",
+              "alt_text": "product-img",
+              "link": ""
+            }
+          },
+          "slide_P6J6e4": {
+            "type": "slide",
+            "settings": {
+              "image": "shopify://shop_images/RSNL_GX_Glade_Front_e4af9210-095d-4356-b961-8fae0bda3ade.png",
+              "title": "Glade",
+              "alt_text": "product-img",
+              "link": ""
+            }
+          },
+          "slide_XmrgJY": {
+            "type": "slide",
+            "settings": {
+              "image": "shopify://shop_images/RSNL_GX_Slate_Front_510de33e-5729-4701-a53d-7ede836b10dc.png",
+              "title": "SLate",
+              "alt_text": "product-img",
+              "link": ""
+            }
+          },
+          "slide_zNeRmy": {
+            "type": "slide",
+            "settings": {
+              "image": "shopify://shop_images/RSNL_GX_Quake_Front_bcaf9d30-4bd6-4cef-910f-9f9d8da7a31c.png",
+              "title": "Quake",
+              "alt_text": "product-img",
+              "link": ""
+            }
+          }
+        },
+        "block_order": [
+          "slide_tp7gC4",
+          "slide_P6J6e4",
+          "slide_XmrgJY",
+          "slide_zNeRmy"
+        ],
+        "settings": {
+          "gif_image": "shopify://shop_images/BBPointing1_e0fd9141-2067-4d1b-bf72-cfd29775156d.gif",
+          "title": "THAT <br>FEELING",
+          "subtitle": "Remember the rush of unboxing a new action figure as a kid? Yeah. That feeling. We’re bringing it back.",
+          "description": "RSNL blends performance and bold design into a collectible experience that upgrades your routine and your shelf. You’ll smell sharp, feel confident, and unbox that core memory every time.",
+          "footer_text": "STAY LETHAL.",
+          "center_text": "PRIME"
+        }
+      },
+      "rsn-second-banner": {
+        "type": "rsn-second-banner",
+        "blocks": {
+          "slide_GTJbzN": {
+            "type": "slide",
+            "settings": {
+              "link": "#",
+              "gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/Play_Animation.gif?v=1756759739",
+              "image": "shopify://shop_images/Play_Core.png",
+              "title": "DRIP",
+              "subtitle": "BOLD. WARM. UNFORGETABLE.",
+              "description": "Your night-out weapon — dates, parties, late nights.",
+              "extra_text": "Warm spice, sweet vanilla, smoky amber",
+              "text_color": "#ff0000",
+              "underline_color": "#ff0000"
+            }
+          },
+          "slide_FRWBMe": {
+            "type": "slide",
+            "settings": {
+              "link": "#",
+              "gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/Move_Animation_3e29dc11-c665-44b4-96cb-6f4116679f67.gif?v=1757243129",
+              "image": "shopify://shop_images/Move_Core.png",
+              "title": "PULSE",
+              "subtitle": "FRESH. ENERGIZED. TACTICAL.",
+              "description": "Made to move—gym sessions, hikes, and on the go.",
+              "extra_text": "Citrus, cool water, smooth musk",
+              "text_color": "#ccff00",
+              "underline_color": "#ccff00"
+            }
+          },
+          "slide_hGNc3M": {
+            "type": "slide",
+            "settings": {
+              "link": "#",
+              "gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/Work_Animation.gif?v=1756759712",
+              "image": "shopify://shop_images/Work_Core.png",
+              "title": "FRESH",
+              "subtitle": "CLEAN. CRISP. CONFIDENT.",
+              "description": "Built for the grind — office days, coffee runs, and getting things done.",
+              "extra_text": "Citrus, crisp apple, clean woods",
+              "text_color": "#00f0ff",
+              "underline_color": "#00f0ff"
+            }
+          },
+          "slide_L3EpD7": {
+            "type": "slide",
+            "settings": {
+              "link": "#",
+              "gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/Move_Animation_3e29dc11-c665-44b4-96cb-6f4116679f67.gif?v=1757243129",
+              "image": "shopify://shop_images/Move_Core.png",
+              "title": "PULSE",
+              "subtitle": "FRESH. ENERGIZED. TACTICAL.",
+              "description": "Made to move—gym sessions, hikes, and on the go.",
+              "extra_text": "Citrus, cool water, smooth musk",
+              "text_color": "#ccff00",
+              "underline_color": "#ccff00"
+            }
+          }
+        },
+        "block_order": [
+          "slide_GTJbzN",
+          "slide_FRWBMe",
+          "slide_hGNc3M",
+          "slide_L3EpD7"
+        ],
+        "settings": {
+          "main_title": "STAY READY",
+          "sub_title": "THREE SCENTS. ONE MISSION.",
+          "bottom_subtitle": "THE RSNL GX",
+          "bottom_title": "LET’S TALK<br> ABOUT <br>THE CORE",
+          "bottom_text1": "SNAPS IN. POPS OUT.",
+          "bottom_text2": "FULLY FUNCTIONAL SOLO.",
+          "bottom_image": "shopify://shop_images/Core_HighRes.png"
+        }
+      },
+      "rsn-lock-section": {
+        "type": "rsn-lock-section",
+        "settings": {
+          "title": "LOCK N’ LOAD!",
+          "heading": "",
+          "desktop_gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/LoadPullSpray_Desktop_166ca742-28c8-4344-9a6a-19a454b463be.gif?v=1757243121",
+          "mobile_gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/LoadPullSpray_Gif_1.gif?v=1757021382"
+        }
+      },
+      "rsn-comig-sec": {
+        "type": "rsn-comig-sec",
+        "settings": {
+          "carton_image": "shopify://shop_images/BB_Kickstarter_1.svg",
+          "heading_1": "COMING TO KICKSTARTER",
+          "subheading_1": "AVAILABLE ONLY THROUGH OUR LAUNCH CAMPAIGN.",
+          "heading_2": "BACK EARLY TO UNLOCK!",
+          "subheading_2": "LIMITED-EDITION DROPS - SURPRISE UPGRADES - EXCLUSIVE RSNL GEAR"
+        }
+      },
+      "rsn-fight-section": {
+        "type": "rsn-fight-section",
+        "settings": {
+          "fight_gif_url": "https://cdn.shopify.com/s/files/1/0621/8783/1343/files/BB-SprayDK_Animation_1.gif?v=1756810631"
+        }
+      },
+      "rsn-see-you-section": {
+        "type": "rsn-see-you-section",
+        "settings": {
+          "subtitle": "FOR THE PEOPLE",
+          "main_title": "WE SEE YOU",
+          "desc_1": "Most guys settle for products that barely work or pay luxury prices for brands that don’t see them.",
+          "desc_2": "RSNL was built for the ones in between—the grinders, the gamers, the underdogs, the ones who don’t fit the mold.",
+          "desc_3": "<p>DESIGNED WITH PURPOSE.<br/>BUILT FOR ACTION.</p>",
+          "desc_4": ""
+        }
+      },
+      "rsn-stay-lethal-section": {
+        "type": "rsn-stay-lethal-section",
+        "settings": {
+          "bg_image": "shopify://shop_images/BG_Shape_1.svg",
+          "heading": "STAY LETHAL",
+          "slider_text": "LIMITED DROPS • EXCLUSIVE PERKS • EARLY BACKER REWARD • LIMITED DROPS • EXCLUSIVE PERKS • EARLY BACKER REWARD"
+        }
+      },
+      "rsn-faq": {
+        "type": "rsn-faq",
+        "blocks": {
+          "faq_YbkYWq": {
+            "type": "faq",
+            "settings": {
+              "question": "What makes RSNL different from every other personal care brand?",
+              "answer": "RSNL is engineered for impact—literally. We’ve weaponized personal care with a bold, collectible, and customizable design built for today’s modern warrior. Premium ingredients. Interchangeable scent cartridges. Eco-friendly. Shockproof. And most importantly—fun to unbox and exciting to use."
+            }
+          },
+          "faq_CJp844": {
+            "type": "faq",
+            "settings": {
+              "question": "How does the RSNL GX work?",
+              "answer": "The GX doesn’t just look cool, it’s a fully functional fragrance system with a squeeze-activated spray handle, safety lock, and a removable Core. It’s built tough, travels easy, and hits hard."
+            }
+          },
+          "faq_nwTDfU": {
+            "type": "faq",
+            "settings": {
+              "question": "What scents are launching with the RSNL GX?",
+              "answer": "We’re dropping three signature RSNL scents:<br>\nWork – Clean, crisp, and built for everyday missions.<br>\nMove – Fresh and active for gym days or on-the-go.<br>\nPlay – Bold and magnetic—your wingman for date nights, parties, and clubs."
+            }
+          },
+          "faq_aaU7FY": {
+            "type": "faq",
+            "settings": {
+              "question": "What exactly is the RSNL Core-and how does it work?",
+              "answer": "The Core is our secret weapon: a replaceable glass fragrance cartridge protected by a durable shell. It clicks into the base of your GX and stays locked until you’re ready to swap it out. No messy refills, no guesswork, just pop in a new Core and keep going."
+            }
+          },
+          "faq_MPWmae": {
+            "type": "faq",
+            "settings": {
+              "question": "Can I customize my GX?",
+              "answer": "Absolutely. The GX is designed to mix and match colors, Cores, and more. We’re planning limited-edition drops, collabs, and collectible versions to make each grenade feel like yours. Build your RSNL."
+            }
+          },
+          "faq_gm7DRE": {
+            "type": "faq",
+            "settings": {
+              "question": "Where is RSNL made?",
+              "answer": "RSNL products are crafted with care using responsibly sourced ingredients and sustainable packaging. We're working with vetted manufacturing partners to deliver quality without compromise. Final production details will be shared as we get closer to launch."
+            }
+          },
+          "faq_NFeEKb": {
+            "type": "faq",
+            "settings": {
+              "question": "How can I make sure I don't miss out?",
+              "answer": "Email subscribers get early access, surprise drops, and exclusive perks. We’re dropping limited-edition colors and collectibles for backers only—don’t sleep on it."
+            }
+          }
+        },
+        "block_order": [
+          "faq_YbkYWq",
+          "faq_CJp844",
+          "faq_nwTDfU",
+          "faq_aaU7FY",
+          "faq_MPWmae",
+          "faq_gm7DRE",
+          "faq_NFeEKb"
+        ],
+        "settings": {
+          "heading": "FAQS"
+        }
+      },
+      "rsn-footer": {
+        "type": "rsn-footer",
+        "settings": {
+          "footer_text": "Copyright © 2025 RSNL",
+          "privacy_text": "Privacy Policy",
+          "privacy_link": ""
+        }
+      },
+      "rsn-questionair-form": {
+        "type": "rsn-questionair-form",
+        "blocks": {
+          "question_ywmnRd": {
+            "type": "question",
+            "settings": {
+              "question": "What is the reason you didn’t reserve the GX?",
+              "options": "Too expensive | Not sure about the quality | Positive reviews/testimonials | Exclusive early-bird perks"
+            }
+          },
+          "question_LqPDFM": {
+            "type": "question",
+            "settings": {
+              "question": "What are your main concerns about reserving the GX?",
+              "options": "Product may not live up to expectations | Risk of delays or not receiving it | Too expensive for what it offers | Don’t understand how it works | Already have a similar product"
+            }
+          },
+          "question_9DYL6d": {
+            "type": "question",
+            "settings": {
+              "question": "At what price would you consider the product to be a great buy for the money?",
+              "options": "Under $50 | $50–$70 | $70–$90 | $90–$120 | $120+"
+            }
+          },
+          "question_mq8ijx": {
+            "type": "question",
+            "settings": {
+              "question": "What would you change in the GX in order to make it better?",
+              "options": "Offer more colors/designs | Offer bundle/subscription discounts | Add new features/functions | Nothing — it’s already great"
+            }
+          },
+          "question_yKkVdd": {
+            "type": "question",
+            "settings": {
+              "question": "Which GX color option do you prefer the most?",
+              "options": "Prime (Black) | Glade (Green) | Quake (Tan) | Slate (Blue)"
+            }
+          },
+          "question_xXd4FT": {
+            "type": "question",
+            "settings": {
+              "question": "Do you think you might buy the GX in the future?",
+              "options": "Yes, definitely | Maybe, depending on price/reviews | Probably not | Definitely not"
+            }
+          },
+          "question_dhR6qh": {
+            "type": "question",
+            "settings": {
+              "question": "I am always the first person to buy the latest product/inno - vations in this category. How much do you agree?",
+              "options": "Strongly agree | Agree | Neutral | Disagree | Strongly disagree"
+            }
+          },
+          "question_TNf684": {
+            "type": "question",
+            "settings": {
+              "question": "How likely are you to recommend GX to a friend or col - league?",
+              "options": "Very likely | Likely | Neutral | Unlikely | Very unlikely"
+            }
+          }
+        },
+        "block_order": [
+          "question_ywmnRd",
+          "question_LqPDFM",
+          "question_9DYL6d",
+          "question_mq8ijx",
+          "question_yKkVdd",
+          "question_xXd4FT",
+          "question_dhR6qh",
+          "question_TNf684"
+        ],
+        "settings": {
+          "headline": "If You Have A Sec",
+          "intro_text": "",
+          "button_text": "Send",
+          "require_email": false,
+          "checkbox_border": "shopify://shop_images/Questionnaire_Empty_Check_Box.svg",
+          "checkbox_check": "shopify://shop_images/Questionnaire_Checkmark.svg",
+          "subject_prefix": "GX Feedback"
+        }
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "319724205969189013": {
+        "type": "shopify://apps/hulk-form-builder/blocks/app-embed/b6b8dd14-356b-4725-a4ed-77232212b3c3",
+        "disabled": false,
+        "settings": {}
+      }
+    },
+    "color_schemes": {
+      "scheme-1": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "text": "#121212",
+          "button": "#121212",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#121212",
+          "shadow": "#121212"
+        }
+      },
+      "scheme-2": {
+        "settings": {
+          "background": "#f3f3f3",
+          "background_gradient": "",
+          "text": "#121212",
+          "button": "#121212",
+          "button_label": "#f3f3f3",
+          "secondary_button_label": "#121212",
+          "shadow": "#121212"
+        }
+      },
+      "scheme-3": {
+        "settings": {
+          "background": "#242833",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#ffffff",
+          "button_label": "#000000",
+          "secondary_button_label": "#ffffff",
+          "shadow": "#121212"
+        }
+      },
+      "scheme-4": {
+        "settings": {
+          "background": "#121212",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#ffffff",
+          "button_label": "#121212",
+          "secondary_button_label": "#ffffff",
+          "shadow": "#121212"
+        }
+      },
+      "scheme-5": {
+        "settings": {
+          "background": "#334fb4",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#ffffff",
+          "button_label": "#334fb4",
+          "secondary_button_label": "#ffffff",
+          "shadow": "#121212"
+        }
+      }
+    }
+  },
+  "presets": {
+    "Default": {
+      "logo_width": 90,
+      "color_schemes": {
+        "scheme-1": {
+          "settings": {
+            "background": "#FFFFFF",
+            "background_gradient": "",
+            "text": "#121212",
+            "button": "#121212",
+            "button_label": "#FFFFFF",
+            "secondary_button_label": "#121212",
+            "shadow": "#121212"
+          }
+        },
+        "scheme-2": {
+          "settings": {
+            "background": "#F3F3F3",
+            "background_gradient": "",
+            "text": "#121212",
+            "button": "#121212",
+            "button_label": "#F3F3F3",
+            "secondary_button_label": "#121212",
+            "shadow": "#121212"
+          }
+        },
+        "scheme-3": {
+          "settings": {
+            "background": "#242833",
+            "background_gradient": "",
+            "text": "#FFFFFF",
+            "button": "#FFFFFF",
+            "button_label": "#000000",
+            "secondary_button_label": "#FFFFFF",
+            "shadow": "#121212"
+          }
+        },
+        "scheme-4": {
+          "settings": {
+            "background": "#121212",
+            "background_gradient": "",
+            "text": "#FFFFFF",
+            "button": "#FFFFFF",
+            "button_label": "#121212",
+            "secondary_button_label": "#FFFFFF",
+            "shadow": "#121212"
+          }
+        },
+        "scheme-5": {
+          "settings": {
+            "background": "#334FB4",
+            "background_gradient": "",
+            "text": "#FFFFFF",
+            "button": "#FFFFFF",
+            "button_label": "#334FB4",
+            "secondary_button_label": "#FFFFFF",
+            "shadow": "#121212"
+          }
+        }
+      },
+      "type_header_font": "assistant_n4",
+      "heading_scale": 100,
+      "type_body_font": "assistant_n4",
+      "body_scale": 100,
+      "page_width": 1200,
+      "spacing_sections": 0,
+      "spacing_grid_horizontal": 8,
+      "spacing_grid_vertical": 8,
+      "animations_reveal_on_scroll": true,
+      "animations_hover_elements": "none",
+      "buttons_border_thickness": 1,
+      "buttons_border_opacity": 100,
+      "buttons_radius": 0,
+      "buttons_shadow_opacity": 0,
+      "buttons_shadow_horizontal_offset": 0,
+      "buttons_shadow_vertical_offset": 4,
+      "buttons_shadow_blur": 5,
+      "variant_pills_border_thickness": 1,
+      "variant_pills_border_opacity": 55,
+      "variant_pills_radius": 40,
+      "variant_pills_shadow_opacity": 0,
+      "variant_pills_shadow_horizontal_offset": 0,
+      "variant_pills_shadow_vertical_offset": 4,
+      "variant_pills_shadow_blur": 5,
+      "inputs_border_thickness": 1,
+      "inputs_border_opacity": 55,
+      "inputs_radius": 0,
+      "inputs_shadow_opacity": 0,
+      "inputs_shadow_horizontal_offset": 0,
+      "inputs_shadow_vertical_offset": 4,
+      "inputs_shadow_blur": 5,
+      "card_style": "standard",
+      "card_image_padding": 0,
+      "card_text_alignment": "left",
+      "card_color_scheme": "scheme-2",
+      "card_border_thickness": 0,
+      "card_border_opacity": 10,
+      "card_corner_radius": 0,
+      "card_shadow_opacity": 0,
+      "card_shadow_horizontal_offset": 0,
+      "card_shadow_vertical_offset": 4,
+      "card_shadow_blur": 5,
+      "collection_card_style": "standard",
+      "collection_card_image_padding": 0,
+      "collection_card_text_alignment": "left",
+      "collection_card_color_scheme": "scheme-2",
+      "collection_card_border_thickness": 0,
+      "collection_card_border_opacity": 10,
+      "collection_card_corner_radius": 0,
+      "collection_card_shadow_opacity": 0,
+      "collection_card_shadow_horizontal_offset": 0,
+      "collection_card_shadow_vertical_offset": 4,
+      "collection_card_shadow_blur": 5,
+      "blog_card_style": "standard",
+      "blog_card_image_padding": 0,
+      "blog_card_text_alignment": "left",
+      "blog_card_color_scheme": "scheme-2",
+      "blog_card_border_thickness": 0,
+      "blog_card_border_opacity": 10,
+      "blog_card_corner_radius": 0,
+      "blog_card_shadow_opacity": 0,
+      "blog_card_shadow_horizontal_offset": 0,
+      "blog_card_shadow_vertical_offset": 4,
+      "blog_card_shadow_blur": 5,
+      "text_boxes_border_thickness": 0,
+      "text_boxes_border_opacity": 10,
+      "text_boxes_radius": 0,
+      "text_boxes_shadow_opacity": 0,
+      "text_boxes_shadow_horizontal_offset": 0,
+      "text_boxes_shadow_vertical_offset": 4,
+      "text_boxes_shadow_blur": 5,
+      "media_border_thickness": 1,
+      "media_border_opacity": 5,
+      "media_radius": 0,
+      "media_shadow_opacity": 0,
+      "media_shadow_horizontal_offset": 0,
+      "media_shadow_vertical_offset": 4,
+      "media_shadow_blur": 5,
+      "popup_border_thickness": 1,
+      "popup_border_opacity": 10,
+      "popup_corner_radius": 0,
+      "popup_shadow_opacity": 5,
+      "popup_shadow_horizontal_offset": 0,
+      "popup_shadow_vertical_offset": 4,
+      "popup_shadow_blur": 5,
+      "drawer_border_thickness": 1,
+      "drawer_border_opacity": 10,
+      "drawer_shadow_opacity": 0,
+      "drawer_shadow_horizontal_offset": 0,
+      "drawer_shadow_vertical_offset": 4,
+      "drawer_shadow_blur": 5,
+      "badge_position": "bottom left",
+      "badge_corner_radius": 40,
+      "sale_badge_color_scheme": "scheme-4",
+      "sold_out_badge_color_scheme": "scheme-3",
+      "brand_headline": "",
+      "brand_description": "<p></p>",
+      "brand_image_width": 100,
+      "social_twitter_link": "",
+      "social_facebook_link": "",
+      "social_pinterest_link": "",
+      "social_instagram_link": "",
+      "social_tiktok_link": "",
+      "social_tumblr_link": "",
+      "social_snapchat_link": "",
+      "social_youtube_link": "",
+      "social_vimeo_link": "",
+      "predictive_search_enabled": true,
+      "predictive_search_show_vendor": false,
+      "predictive_search_show_price": false,
+      "currency_code_enabled": true,
+      "cart_type": "notification",
+      "show_vendor": false,
+      "show_cart_note": false,
+      "cart_drawer_collection": "",
+      "cart_color_scheme": "scheme-1",
+      "sections": {
+        "main-password-header": {
+          "type": "main-password-header",
+          "settings": {
+            "color_scheme": "scheme-1"
+          }
+        },
+        "main-password-footer": {
+          "type": "main-password-footer",
+          "settings": {
+            "color_scheme": "scheme-1"
+          }
+        }
+      }
+    }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      "#shopify-installments {color: white !important;}"
+    ]
+  }
+}

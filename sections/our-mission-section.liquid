@@ -1,0 +1,50 @@
+<div class="our-mission-bg" style="background-image: url({{ section.settings.right-bg-img | img_url: '1920x' }});">
+  <div class="our-mission-wrapper">
+      <div class="our-mission-left">
+          <span>{{ section.settings.small-heading }}</span>
+          <h2>{{ section.settings.heading }}</h2>
+          {{ section.settings.richtext }}
+      </div>
+  </div>
+  <!-- <div class="our-mission-right">
+      <img src="{{ section.settings.right-bg-img | img_url: '1920x' }}" alt="BG Image" class="mission-right-bg">
+      <img src="{{ section.settings.right-product-img | img_url: '1920x' }}" alt="BG Image" class="mission-right-product">
+  </div> -->
+  
+</div>
+
+
+
+{% schema %}
+  {
+    "name": "Our Mission Section",
+    "class": "our-mission-section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "small-heading",
+        "label": "Small Heading"
+      },
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "richtext",
+        "label": "Description"
+      },
+      {
+        "type": "image_picker",
+        "id": "right-bg-img",
+        "label": "Right Background Image"
+      }
+    ],
+      "presets": [
+        {
+          "name": "Our Mission Section"
+        }
+      ]
+  }
+{% endschema %}

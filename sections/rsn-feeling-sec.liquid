@@ -1,0 +1,168 @@
+<style>
+  /* Ensure the navigation title is always visible */
+  .navigation-main .slider-centr {
+    display: block;
+  }
+</style>
+
+<section class="feeling-sec">
+  {% if section.settings.gif_image != blank %}
+    {{ section.settings.gif_image | image_url: width: 800 | image_tag: alt: "BBPointing", loading: "lazy", widths: "400,800,1200", class: "pointing-img" }}
+  {% endif %}
+  <div class="custom-container">
+    <div class="feeling-desc">
+      <h2 class="sec-title">{{ section.settings.title }}</h2>
+      <h5 class="innter-desc">{{ section.settings.subtitle }}</h5>
+      <p>{{ section.settings.description }}</p>
+      <h5 class="innter-desc">{{ section.settings.footer_text }}</h5>
+    </div>
+  </div>
+  <div class="product-slider">
+    <div class="custom-container">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          {% for block in section.blocks %}
+            <div class="swiper-slide" data-title="{{ block.settings.title }}">
+              <div class="product-img custom-mb-product-img">
+                <a href="{{ block.settings.link }}">
+                  {{ block.settings.image | image_url: width: 1200 | image_tag: alt: block.settings.alt_text, loading: "lazy"}}
+                </a>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <div class="navigation-main">
+          <div class="swiper-button-next"><span class="right-arrow"></span>
+			    	        	<span class="right-arrow"></span>
+			    	        	<span class="right-arrow"></span>
+			    	        	<span class="right-angle"></span></div>
+ <div class="slider-centr">
+  <h2 class="sec-title" id="active-slide-title"></h2>
+</div>
+
+
+          <div class="swiper-button-prev"><span class="left-angle"></span>
+			    	        	<span class="left-arrow"></span>
+			    	        	<span class="left-arrow"></span>
+			    	        	<span class="left-arrow"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  function updateSlideTitle() {
+    const activeSlide = document.querySelector('.swiper-slide-active');
+    const titleElement = document.getElementById('active-slide-title');
+    
+    if (activeSlide && titleElement) {
+      const slideTitle = activeSlide.getAttribute('data-title');
+      titleElement.textContent = slideTitle || '';
+    }
+  }
+
+  // Initialize when Swiper is ready
+  function initializeSwiperListener() {
+    const swiperElement = document.querySelector('.mySwiper');
+
+    if (swiperElement && swiperElement.swiper) {
+      swiperElement.swiper.on('slideChange', updateSlideTitle);
+      updateSlideTitle(); // Set initial title
+      return true;
+    }
+    return false;
+  }
+
+  if (!initializeSwiperListener()) {
+    // Retry after Swiper initializes
+    setTimeout(() => {
+      if (initializeSwiperListener()) {
+        updateSlideTitle();
+      }
+    }, 5000);
+  }
+});
+
+</script>
+
+{% schema %}
+{
+  "name": "Feeling Section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "gif_image",
+      "label": "GIF Image"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "THAT FEELING"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Remember the rush of unboxing a new action figure as a kid?"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "RSNL blends performance and bold design into a collectible experience."
+    },
+    {
+      "type": "text",
+      "id": "footer_text",
+      "label": "Footer Text",
+      "default": "STAY LETHAL."
+    },
+    {
+      "type": "text",
+      "id": "center_text",
+      "label": "Center Text",
+      "default": "PRIME"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Product Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Slide Image"
+        },
+        {
+  "type": "text",
+  "id": "title",
+  "label": "Image Title",
+  "default": "My Product"
+},
+        {
+          "type": "text",
+          "id": "alt_text",
+          "label": "Alt Text",
+          "default": "product-img"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": "Feeling Section",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

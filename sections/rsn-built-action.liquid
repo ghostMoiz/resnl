@@ -1,0 +1,99 @@
+<section class="built-action">
+  <div class="custom-container">
+    <div class="built-action-main">
+      
+      <div class="animation-video">
+        {% if section.settings.video_source == 'mp4' and section.settings.mp4_video != blank %}
+          <video autoplay muted playsinline loop preload="auto"
+            {% if section.settings.poster_image != blank %}poster="{{ section.settings.poster_image | image_url: width: 1200 }}"{% endif %}>
+            <source src="{{ section.settings.mp4_video }}" type="video/mp4">
+          </video>
+        {% elsif section.settings.video_source == 'youtube' and section.settings.youtube_url != blank %}
+          <div class="video-embed">
+            <iframe 
+              src="https://www.youtube.com/embed/{{ section.settings.youtube_url | replace: 'https://www.youtube.com/watch?v=', '' }}?autoplay=1&mute=1&loop=1&playlist={{ section.settings.youtube_url | replace: 'https://www.youtube.com/watch?v=', '' }}" 
+              frameborder="0" 
+              allow="autoplay; encrypted-media" 
+              allowfullscreen>
+            </iframe>
+          </div>
+        {% endif %}
+      </div>
+      
+      <div class="built-desc cstm-dsc">
+        <h4 class="sub-title">{{ section.settings.sub_title }}</h4>
+        <h2 class="built-for sec-title">{{ section.settings.main_title }}</h2>
+        <div class="form">
+          <form method="post" action="/contact#ContactForm" id="ContactForm">
+            <input type="email" name="contact[email]" placeholder="{{ section.settings.email_placeholder }}" required>
+            <input class="button-design" type="submit" value="{{ section.settings.button_text }}">
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Built for Action",
+  "settings": [
+    {
+      "type": "radio",
+      "id": "video_source",
+      "label": "Video Source",
+      "options": [
+        { "value": "mp4", "label": "Upload MP4" },
+        { "value": "youtube", "label": "YouTube" }
+      ],
+      "default": "mp4"
+    },
+    {
+      "type": "url",
+      "id": "mp4_video",
+      "label": "MP4 Video URL",
+      "info": "Upload your MP4 in Files and paste the URL here."
+    },
+    {
+      "type": "text",
+      "id": "youtube_url",
+      "label": "YouTube Video URL"
+    },
+    {
+      "type": "image_picker",
+      "id": "poster_image",
+      "label": "Poster Image"
+    },
+    {
+      "type": "text",
+      "id": "sub_title",
+      "label": "Sub Title",
+      "default": "DESIGNED TO COLLECT"
+    },
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "BUILT FOR ACTION"
+    },
+    {
+      "type": "text",
+      "id": "email_placeholder",
+      "label": "Email Placeholder",
+      "default": "ENTER YOUR EMAIL*"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "SECURE EARLY ACCESS"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Built for Action"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,76 @@
+<div class="page-width">
+    <div class="gallery-inner">
+        <h4>{{ section.settings.heading_text }}</h4>
+
+        <div class="gallery-wrap">
+            <div class="gallery-left gallery-col">
+                <div class="img-card img-align-lg">
+                    <img src="{{ section.settings.img-left-one | img_url: 'master' }}" alt="Card image">
+                </div>
+                <div class="img-card img-align-sm">
+                    <img src="{{ section.settings.img-left-two | img_url: 'master' }}" alt="Card image">
+                </div>
+            </div>
+            <div class="gallery-center gallery-col">
+                <div class="img-card img-align-lg">
+                    <img src="{{ section.settings.img-center | img_url: 'master' }}" alt="Card image">
+                </div>
+            </div>
+            <div class="gallery-right gallery-col">
+                <div class="img-card img-align-sm">
+                    <img src="{{ section.settings.right-img-one | img_url: 'master' }}" alt="Card image">
+                </div>
+                <div class="img-card img-align-lg">
+                    <img src="{{ section.settings.right-img-two | img_url: 'master' }}" alt="Card image">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+{% schema %}
+  {
+    "name": "Gallery Section",
+    "class": "gallery-section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading_text",
+        "label": "Deal Heading"
+      },
+      {
+        "type": "image_picker",
+        "id": "img-left-one",
+        "label": "Left image one"
+      },
+      {
+        "type": "image_picker",
+        "id": "img-left-two",
+        "label": "Left image two"
+      },
+      {
+        "type": "image_picker",
+        "id": "img-center",
+        "label": "Center image"
+      },
+      {
+        "type": "image_picker",
+        "id": "right-img-one",
+        "label": "Right image one"
+      },
+      {
+        "type": "image_picker",
+        "id": "right-img-two",
+        "label": "Right image two"
+      },
+    ],
+    "presets": [ 
+      { 
+        "name": "Gallery Section",
+        "category": "Custom" 
+      } 
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,58 @@
+<div class="container">
+    <div class="faq-wrapper">
+        <div class="faq-heading">
+            <h2>{{ section.settings.heading }}</h2>
+        </div>
+        <div class="faq-row">
+            {% for block in section.blocks %}  
+                <div class="faq-list">
+                  <div class="faq-header">
+                    <h3>{{ block.settings.faq-heading }}</h3>
+                  </div>
+                  <div class="faq-body">
+                    {{ block.settings.faq-list-description }}
+                  </div>
+                </div>
+           {% endfor %}
+        </div>
+    </div>
+</div>
+
+
+
+{% schema %}
+  {
+    "name": "Faq Section",
+    "class": "faq-section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "faqs",
+        "name": "Faqs List",
+        "settings": [
+          {
+            "id": "faq-heading",
+            "type": "text",
+            "label": "Faq List Heading"
+          },
+          {
+            "id": "faq-list-description",
+            "type": "richtext",
+            "label": "Faq List Description"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Faq Section"
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,110 @@
+{% comment %}
+Landing Page Header Section
+- Dynamic Logo
+- Dynamic Logo Link
+- Countdown Timer
+- Dynamic Background Image
+{% endcomment %}
+
+<section class="banner-secs" 
+         {% if section.settings.banner_image != blank %} 
+           style="background-image: url('{{ section.settings.banner_image | image_url: width: 2000 }}'); background-size: cover; background-position: center;" 
+         {% endif %}>
+  <header class="main-header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo-main">
+          <div class="logo">
+            <a href="{{ section.settings.logo_link }}">
+              {% if section.settings.logo_image != blank %}
+                <img 
+                  src="{{ section.settings.logo_image | image_url: width: 200 }}" 
+                  alt="logo" 
+                  width="200" 
+                  height="auto" 
+                  loading="lazy"
+                >
+              {% endif %}
+            </a>
+          </div>
+          <div class="bar-line"><span></span></div>
+        </div>
+        <div class="counter-main">
+          <div class="offer-counter">
+            <h3>{{ section.settings.counter_heading }}</h3>
+          </div>
+        
+          <h2 id="countdown"> 00:00:00 </h2>
+        </div>
+      </div>
+    </div>
+  </header>
+</section>
+
+<script>
+  // Countdown Timer
+  var targetDate = new Date("{{ section.settings.countdown_target }}").getTime();
+
+  var x = setInterval(function() {
+    var now = new Date().getTime();
+    var distance = targetDate - now;
+
+    if (distance <= 0) {
+      document.getElementById("countdown").innerHTML = "LAUNCHED!";
+      clearInterval(x);
+    } else {
+      var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      hours = (hours < 10) ? "0" + hours : hours;
+      minutes = (minutes < 10) ? "0" + minutes : minutes;
+      seconds = (seconds < 10) ? "0" + seconds : seconds;
+
+      document.getElementById("countdown").innerHTML =
+        hours + ":" + minutes + ":" + seconds;
+    }
+  }, 1000);
+</script>
+
+{% schema %}
+{
+  "name": "Landing Page Header",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo_image",
+      "label": "Logo Image"
+    },
+    {
+      "type": "url",
+      "id": "logo_link",
+      "label": "Logo Link",
+      "default": "/"
+    },
+    {
+      "type": "text",
+      "id": "counter_heading",
+      "label": "Counter Heading",
+      "default": "COMING TO KICKSTARTER :"
+    },
+    {
+      "type": "text",
+      "id": "countdown_target",
+      "label": "Countdown Target Date (YYYY-MM-DD)",
+      "default": "2025-12-31"
+    },
+    {
+      "type": "image_picker",
+      "id": "banner_image",
+      "label": "Banner Background Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Landing Page Header",
+      "category": "Landing Page"
+    }
+  ]
+}
+{% endschema %}

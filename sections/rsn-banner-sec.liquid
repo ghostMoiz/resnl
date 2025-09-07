@@ -1,0 +1,100 @@
+<section class="banner-sec">
+  <div class="custom-container">
+    <div class="banner-content">
+      <div class="banner-desc">
+        <div class="bar-title">
+          <h4 class="sub-title">{{ section.settings.sub_title }}</h4>
+          <div class="border-line"><span></span></div>
+        </div>
+        <h1 class="main-title">{{ section.settings.main_title }}</h1>
+        <h5 class="innter-desc  mb-none">{{ section.settings.inner_desc }}</h5>
+        
+        {% if section.settings.enable_form %}
+        <div class="form  mb-none">
+          <form method="post" action="/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="custom-email-form">
+            <input type="hidden" name="form_type" value="customer">
+            <input type="hidden" name="utf8" value="✓">
+            <input type="email" name="contact[email]" placeholder="{{ section.settings.email_placeholder }}" required>
+            <input class="button-design" type="submit" value="{{ section.settings.button_text }}">
+          </form>
+        </div>
+        {% endif %}
+      </div>
+
+      <div class="product-img">
+        {% if section.settings.product_image != blank %}
+          {% assign img = section.settings.product_image %}
+          <img src="{{ img | image_url: width: 600 }}" alt="{{ section.settings.main_title | escape }}" width="600" height="auto" loading="lazy">
+        {% endif %}
+      </div>
+       <div class="banner-desc  mb-area_banner">
+        <h5 class="innter-desc">A FRAGRANCE THAT IS <span class="slider-track">TACTICAL, COLLECTIBLE AND MADE TO UNBOX.</span></h5>
+        
+        {% if section.settings.enable_form %}
+        <div class="form">
+          <form method="post" action="/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="custom-email-form">
+            <input type="hidden" name="form_type" value="customer">
+            <input type="hidden" name="utf8" value="✓">
+            <input type="email" name="contact[email]" placeholder="{{ section.settings.email_placeholder }}" required>
+            <input class="button-design" type="submit" value="{{ section.settings.button_text }}">
+          </form>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Banner Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "sub_title",
+      "label": "Sub Title",
+      "default": "THE RSNL GX"
+    },
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "WEAPONIZED PERSONAL CARE."
+    },
+    {
+      "type": "textarea",
+      "id": "inner_desc",
+      "label": "Inner Description",
+      "default": "A FRAGRANCE THAT IS TACTICAL, COLLECTIBLE AND MADE TO UNBOX."
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_form",
+      "label": "Enable Email Form",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "email_placeholder",
+      "label": "Email Placeholder",
+      "default": "ENTER YOUR EMAIL*"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "SECURE EARLY ACCESS"
+    },
+    {
+      "type": "image_picker",
+      "id": "product_image",
+      "label": "Product Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Banner Section"
+    }
+  ]
+}
+{% endschema %}

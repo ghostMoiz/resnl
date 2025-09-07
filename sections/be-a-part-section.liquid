@@ -1,0 +1,36 @@
+<div class="container">
+    <div class="beapart-wrapper">
+        <div class="beapart-heading">
+            <h2>{{ section.settings.heading }}</h2>
+        </div>
+        <div class="beapart-right-form">
+            {{ section.settings.richtext }}
+             <div style="margin:0 auto;" class="pxFormGenerator" id="dxlcJkkqFcHBSydVOvuV0w"></div> 
+        </div>
+    </div>
+</div>
+
+
+{% schema %}
+  {
+    "name": "Be A Part Section",
+    "class": "beapart-section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "richtext",
+        "label": "Form Heading"
+      }
+    ],
+    "presets": [
+      {
+        "name": "BE A Part"
+      }
+    ]
+  }
+{% endschema %}

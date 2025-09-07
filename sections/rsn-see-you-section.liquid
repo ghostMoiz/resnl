@@ -1,0 +1,65 @@
+{% schema %}
+{
+  "name": "See You Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "FOR THE PEOPLE"
+    },
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "WE SEE YOU"
+    },
+    {
+      "type": "textarea",
+      "id": "desc_1",
+      "label": "Description Line 1",
+      "default": "Most guys settle for products that barely work or pay luxury prices for brands that don’t see them."
+    },
+    {
+      "type": "textarea",
+      "id": "desc_2",
+      "label": "Description Line 2 (White Text)",
+      "default": "RSNL was built for the ones in between—the grinders, the gamers, the underdogs, the ones who don’t fit the mold."
+    },
+    {
+      "type": "richtext",
+      "id": "desc_3",
+      "label": "Description Line 3",
+      "default": "<h5>DESIGNED WITH PURPOSE.</h5>"
+    },
+    {
+      "type": "richtext",
+      "id": "desc_4",
+      "label": "Description Line 4",
+      "default": "<h5>BUILT FOR ACTION.</h5>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "See You Section"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="see-you">
+  <div class="custom-container">
+    <div class="see-you-desc">
+      <div class="talk-desc">
+        <div class="bar-title">
+          <h4 class="sub-title">{{ section.settings.subtitle }}</h4>
+        </div>
+        <h2 class="sec-title">{{ section.settings.main_title }}</h2>
+        <h5 class="innter-desc font_weight-s">{{ section.settings.desc_1 }}</h5>
+        <p class="innter-desc white custom-innter2-desc-mb">{{ section.settings.desc_2 }}</p>
+        <h5 class="innter-desc custom-innter2-desc-mb">{{ section.settings.desc_3 }}</h5>
+        <h5 class="innter-desc custom-innter2-desc-mb">{{ section.settings.desc_4 }}</h5>
+      </div>
+    </div>
+  </div>
+</section>

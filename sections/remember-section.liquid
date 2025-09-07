@@ -1,0 +1,35 @@
+<div class="container">
+    <div class="remember-wrapper">
+        <div class="remember-left-content">
+            {{ section.settings.rich-text }}
+        </div>
+        <div class="remember-right-img">
+            <img src="{{ section.settings.right-img | img_url: '1920x' }}" alt="Icon">
+        </div>
+    </div>
+</div>
+
+
+{% schema %}
+  {
+    "name": "Remember Section",
+    "class": "remember-section",
+    "settings": [
+      {
+        "type": "richtext",
+        "id": "rich-text",
+        "label": "Left Content"
+      },
+      {
+        "type": "image_picker",
+        "id": "right-img",
+        "label": "Right Image"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Remember Section"
+      }
+    ]
+  }
+{% endschema %}
