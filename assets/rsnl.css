@@ -1895,6 +1895,8 @@ offer-counter h3{
       html body .mobile-img {
         height: auto;
     }
+
+
 }
 @media screen and (max-width: 575px) {
 .custom-sec-title-mb {
@@ -2280,6 +2282,7 @@ section.see-you .see-you-desc {
   }
   .coming-carton {
     top: 15px;
+    padding-top: 70px;
   }
   .built-desc h2.sec-title {
     color: #fff;
@@ -2496,6 +2499,18 @@ section.see-you .see-you-desc {
     margin-top: -10px;
     padding-bottom: 10px;
 }
+
+    section.coming-sec {
+  /* background: url(images/Kickstarter-Background.png) #000; */
+  background: url("https://cdn.shopify.com/s/files/1/0621/8783/1343/files/Kickstarter_Background_1.png?v=1756382154")
+    #000;
+  padding-bottom: 1px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: top;
+  margin-top: -9vh;
+}
+
 }
 @media screen and (max-width: 429px) {
     section.stay-lethar .banner-desc:after {
