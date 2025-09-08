@@ -1856,7 +1856,9 @@ section.stay-lethar .banner-desc:after {
     font-size: 26px;
   }
   .slider-track {
-    font-size: 40px;
+    /* font-size: 40px; */
+    font-size: 33px;
+    line-height: 50%;
   }
   section.stay-lethar .banner-desc {
     width: 100%;
