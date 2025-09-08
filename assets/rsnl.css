@@ -253,19 +253,19 @@ html body .button-design:hover {
   color: #ccff00;
 }
 section.video-sec {
-  position: relative;
+  /* position: relative;
   height: 100vh;
-  overflow: hidden;
+  overflow: hidden; */
 }
 section.video-sec video {
-  position: absolute;
+  /* position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover; */
 }
 section.video-img img {
-  width: 100%;
+  /* width: 100%; */
 }
 /*section.built-action {
   background: #CCFF00;
@@ -304,7 +304,7 @@ section.video-img img {
 }
 section.video-img img {
   /* max-width: 50%; */
-  margin: 0 auto;
+  /* margin: 0 auto; */
   
 }
 section.stay-lethar .product-img {
@@ -314,7 +314,7 @@ div#shopify-section-rsn-built-action {
     margin-top: -80px;
 }
 section.video-img {
-  text-align: center;
+  /* text-align: center; */
 }
 .built-desc h4.sub-title {
   color: #000;
@@ -1974,7 +1974,7 @@ offer-counter h3{
     margin-left: 10px;
   }
   section.video-sec {
-    height: 350px;
+    /* height: 350px; */
   }
   section.video-sec video {
     /* height: 100% !important; */
@@ -2365,8 +2365,8 @@ section.see-you .see-you-desc {
     margin: auto;
   }
   section.video-img img {
-    max-width: 100%;
-    margin: 0 auto;
+    /* max-width: 100%;
+    margin: 0 auto; */
 
   }
   .feeling-desc h2.sec-title {
