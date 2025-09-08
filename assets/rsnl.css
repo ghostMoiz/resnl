@@ -1785,12 +1785,23 @@ offer-counter h3{
   div#countdown {
     font-size: 20px;
   }
-  .main-title {
-    font-size: 85px;
-    line-height: 80px;
+  section.stay-lethar .banner-desc h1.main-title {
+    font-size: clamp(114px, 22vw, 184px);
+    line-height: 70%;
   }
-  .form {
-    max-width: 100%;
+
+  section.stay-lethar:after{
+    width: 69vw;
+  }
+
+  section.stay-lethar .banner-desc:after{
+    right: 0px;
+        left: 47vw;
+        width: 13vw;
+        top: 7vh;
+  }
+  section.stay-lethar .form {
+    max-width: 100% !important;
   }
   h5.innter-desc {
     font-size: 28px;
