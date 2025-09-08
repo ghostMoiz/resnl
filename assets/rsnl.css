@@ -2282,7 +2282,7 @@ section.see-you .see-you-desc {
   }
   .coming-carton {
     top: 15px;
-    padding-top: 70px;
+    padding-top: 270px;
   }
   .built-desc h2.sec-title {
     color: #fff;
@@ -2509,6 +2509,7 @@ section.see-you .see-you-desc {
   background-repeat: no-repeat;
   background-position: top;
   margin-top: -9vh;
+  background-size: 90vh;
 }
 
 }
